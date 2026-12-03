@@ -10,7 +10,7 @@
 
 | パス | 内容 | 開発リポジトリ |
 |------|------|----------------|
-| [`/gaimuin/`](./gaimuin/) | 証券外務員一種 CBT対策問題集（全15科目160問・440点模試・画面電卓） | — |
+| [`/gaimuin/`](./gaimuin/) | 証券外務員一種 CBT対策問題集（全15科目500問・独立模試3回分・SRS復習・計算56問・画面電卓） | — |
 | [`/laue/`](./laue/) | X-ray Laue simulator（円筒 IP / Cylindrical） | [32Lwk/xray-laue-backscattering-simulator](https://github.com/32Lwk/xray-laue-backscattering-simulator) |
 | [`/kek-mca/`](./kek-mca/) | KEK MCA 生データ（.mca / .csv、raw のみ） | — |
 | [`/kek-mca/3D/`](./kek-mca/3D/) | He-3 検出器 PHITS 4dtrack 3D 可視化 | — |
