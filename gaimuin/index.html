@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>証券外務員一種 CBT対策問題集 — tools.yutok.dev</title>
+  <meta name="description" content="証券外務員一種（一種外務員資格試験）の全15科目・全160問を網羅した本格CBT対策問題集。本番形式100問/440点模試・160分タイマー・画面電卓・計算問題特訓・2026年最新法改正対応。">
+  <script src="../theme-boot.js"></script>
+  <link rel="stylesheet" href="../theme.css">
+  <link rel="stylesheet" href="./app.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a class="back" href="../">← tools</a>
+      <h1>証券外務員一種 CBT対策問題集</h1>
+      <p class="lead">
+        全15科目・160問収録（○×110問＋五肢選択50問・計算21問）／ 2026年最新法改正対応（TOB 30%ルール・東証15:30延伸・四半期報告書廃止・新NISA）
+      </p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- ダッシュボード統計 -->
+    <section class="stats-grid" id="stats-grid" aria-label="学習進捗">
+      <div class="stat-card">
+        <div class="stat-label">解答済み問題</div>
+        <div class="stat-val" id="stat-solved">0 / 160</div>
+        <div class="stat-sub" id="stat-solved-pct">達成率 0%</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">通算正答率</div>
+        <div class="stat-val" id="stat-acc">—</div>
+        <div class="stat-sub" id="stat-acc-sub">まずは演習を始めましょう</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">要復習（直近誤答）</div>
+        <div class="stat-val warn" id="stat-wrong">0 問</div>
+        <div class="stat-sub" id="stat-bm">ブックマーク 0 問</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">本番CBT模試 最高点</div>
+        <div class="stat-val ok" id="stat-best">— / 440</div>
+        <div class="stat-sub" id="stat-mock-count">合格ライン 308点（70%）</div>
+      </div>
+    </section>
+
+    <!-- メインナビゲーション（タブ） -->
+    <nav class="tabs" id="main-tabs" aria-label="モード切替">
+      <button type="button" class="tab active" data-tab="mock">本番CBT模試</button>
+      <button type="button" class="tab" data-tab="practice">分野別演習</button>
+      <button type="button" class="tab" data-tab="special">集中特訓</button>
+      <button type="button" class="tab" data-tab="review">復習・問題検索</button>
+      <button type="button" class="tab" data-tab="cheatsheet">公式・法改正まとめ</button>
+    </nav>
+
+    <!-- ============================ -->
+    <!-- タブ1: 本番CBT模試セットアップ -->
+    <!-- ============================ -->
+    <section class="panel tab-panel" id="panel-mock">
+      <div class="panel-head">
+        <h2>本番形式 CBT模擬試験（全100問 / 440点満点 / 160分）</h2>
+        <span class="badge accent">合格ライン 308点（70%）</span>
+      </div>
+      <p class="desc">
+        実際の日本証券業協会・一種外務員資格試験と同じ配点構造（<strong>○×式 70問×2点＝140点</strong>、<strong>五肢選択式 30問×10点［五肢択二は各5点部分点］＝300点</strong>、足切りなし）で実力を判定します。本番同様に<strong>画面内ソフトウェア電卓</strong>・見直しフラグ・問題ナビゲーターを使用できます。
+      </p>
+
+      <div id="resume-mock-banner" class="resume-banner" hidden>
+        <div>
+          <strong>中断中の模擬試験があります</strong>
+          <span id="resume-mock-info" class="muted"></span>
+        </div>
+        <div class="row-actions">
+          <button type="button" class="btn primary" id="btn-resume-mock">続きから再開</button>
+          <button type="button" class="btn ghost" id="btn-discard-mock">破棄</button>
+        </div>
+      </div>
+
+      <div class="card-grid two">
+        <div class="mode-card">
+          <div class="mode-tag">おすすめ・初回向け</div>
+          <h3>標準模擬試験（全15科目バランス固定セット）</h3>
+          <p>全15科目の頻出論点・計算問題9問・最新法改正をバランス良く配分した100問（440点満点）。</p>
+          <button type="button" class="btn primary" id="btn-start-standard-mock">標準模試を開始（160分）</button>
+        </div>
+        <div class="mode-card">
+          <div class="mode-tag">実力養成・繰り返し</div>
+          <h3>ランダム模擬試験（160問プールから自動生成）</h3>
+          <p>全160問から本番比率（○×70問＋五肢択一24問＋五肢択二6問）で毎回ランダムに100問を抽出して出題。</p>
+          <button type="button" class="btn" id="btn-start-random-mock">ランダム模試を開始（160分）</button>
+        </div>
+      </div>
+
+      <div class="history-block" id="mock-history-block" hidden>
+        <h3>模擬試験の受験履歴</h3>
+        <div class="history-list" id="mock-history-list"></div>
+      </div>
+    </section>
+
+    <!-- ============================ -->
+    <!-- タブ2: 分野別演習 -->
+    <!-- ============================ -->
+    <section class="panel tab-panel" id="panel-practice" hidden>
+      <div class="panel-head">
+        <h2>分野別・科目別演習（即時採点＆詳細解説）</h2>
+      </div>
+      <p class="desc">
+        1問ずつその場で正誤と詳しい解説を確認しながら学習します。科目や出題形式を絞り込んで効率よく弱点を潰せます。
+      </p>
+
+      <div class="filter-bar">
+        <label class="field inline">
+          <span>出題形式</span>
+          <select id="practice-type-filter">
+            <option value="all">すべて（○×＋五肢選択）</option>
+            <option value="ox">○×式のみ（2点問題）</option>
+            <option value="choice">五肢選択式のみ（10点問題）</option>
+          </select>
+        </label>
+        <label class="field inline">
+          <span>出題順</span>
+          <select id="practice-order">
+            <option value="seq">標準順</option>
+            <option value="shuffle">シャッフル</option>
+            <option value="unsolved">未解答・誤答を優先</option>
+          </select>
+        </label>
+        <button type="button" class="btn primary" id="btn-start-all-practice">全15科目まとめて演習</button>
+      </div>
+
+      <div id="category-groups" class="category-groups"></div>
+    </section>
+
+    <!-- ============================ -->
+    <!-- タブ3: 集中特訓 -->
+    <!-- ============================ -->
+    <section class="panel tab-panel" id="panel-special" hidden>
+      <div class="panel-head">
+        <h2>重点テーマ集中特訓</h2>
+      </div>
+      <p class="desc">
+        一種合格の合否を分ける高配点テーマ・一種独自範囲・最新法改正だけを抜き出して集中的に演習できます。
+      </p>
+      <div class="card-grid two" id="special-cards"></div>
+    </section>
+
+    <!-- ============================ -->
+    <!-- タブ4: 復習・問題検索 -->
+    <!-- ============================ -->
+    <section class="panel tab-panel" id="panel-review" hidden>
+      <div class="panel-head">
+        <h2>弱点リベンジ・全問題検索</h2>
+        <button type="button" class="btn danger-ghost" id="btn-reset-progress">学習履歴を初期化</button>
+      </div>
+
+      <div class="card-grid three review-quick">
+        <div class="mode-card compact">
+          <h3>直近で間違えた問題</h3>
+          <p id="rev-wrong-count" class="big-num">0 問</p>
+          <button type="button" class="btn primary" id="btn-review-wrong">誤答リベンジ演習</button>
+        </div>
+        <div class="mode-card compact">
+          <h3>ブックマーク済み</h3>
+          <p id="rev-bm-count" class="big-num">0 問</p>
+          <button type="button" class="btn" id="btn-review-bm">ブックマーク演習</button>
+        </div>
+        <div class="mode-card compact">
+          <h3>未解答の問題</h3>
+          <p id="rev-unsolved-count" class="big-num">0 問</p>
+          <button type="button" class="btn" id="btn-review-unsolved">未解答だけ解く</button>
+        </div>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="question-search" placeholder="キーワードで全160問を検索（例：追証、TOB、経過利子、NISA、デュレーション、ストラドル…）">
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </section>
+
+    <!-- ============================ -->
+    <!-- タブ5: 公式・法改正チートシート -->
+    <!-- ============================ -->
+    <section class="panel tab-panel" id="panel-cheatsheet" hidden>
+      <div class="panel-head">
+        <h2>一種必須公式・2026年最新法改正チートシート</h2>
+      </div>
+      <p class="desc">
+        試験直前の総確認用です。計算問題の定番公式と、2024〜2026年の重要法改正・絶対暗記数値をまとめました。
+      </p>
+      <div class="search-box">
+        <input type="search" id="cheat-search" placeholder="公式・用語を絞り込み（例：追証、パリティ、30%、15:30、CAPM…）">
+      </div>
+      <div id="cheatsheet-content" class="cheatsheet-content"></div>
+    </section>
+
+    <!-- ============================ -->
+    <!-- 演習 / 模擬試験 実行ビュー -->
+    <!-- ============================ -->
+    <section class="runner" id="runner-view" hidden aria-label="演習画面">
+      <div class="runner-bar panel">
+        <div class="runner-left">
+          <button type="button" class="btn ghost sm" id="btn-exit-runner">← 一覧へ戻る</button>
+          <span class="runner-title" id="runner-title">演習モード</span>
+          <span class="badge" id="runner-progress">1 / 10</span>
+        </div>
+        <div class="runner-right">
+          <span class="timer-pill" id="runner-timer" hidden>02:40:00</span>
+          <button type="button" class="btn sm" id="btn-toggle-calc" title="CBT画面電卓を開く">電卓</button>
+          <button type="button" class="btn sm" id="btn-toggle-nav">問題一覧</button>
+          <button type="button" class="btn primary sm" id="btn-finish-exam" hidden>採点して終了</button>
+        </div>
+      </div>
+
+      <div class="runner-layout">
+        <div class="question-stage panel" id="question-stage">
+          <div class="q-meta">
+            <div class="q-meta-left">
+              <span class="q-num" id="q-num">問 1</span>
+              <span class="badge" id="q-type-badge">○×式（2点）</span>
+              <span class="badge muted-badge" id="q-cat-badge">金融商品取引法</span>
+              <span id="q-tags" class="q-tags"></span>
+            </div>
+            <div class="q-meta-right">
+              <button type="button" class="icon-btn" id="btn-flag" title="あとで見直すフラグ">フラグ</button>
+              <button type="button" class="icon-btn" id="btn-bookmark" title="ブックマーク">☆ 保存</button>
+            </div>
+          </div>
+
+          <div class="q-text" id="q-text"></div>
+          <div class="q-hint" id="q-hint" hidden></div>
+          <div class="q-choices" id="q-choices"></div>
+
+          <div class="q-submit-row" id="q-submit-row" hidden>
+            <button type="button" class="btn primary" id="btn-check-answer">解答を確定する</button>
+          </div>
+
+          <div class="q-explain" id="q-explain" hidden>
+            <div class="explain-head" id="explain-head"></div>
+            <div class="explain-body" id="explain-body"></div>
+          </div>
+
+          <div class="q-nav-footer">
+            <button type="button" class="btn" id="btn-prev">← 前の問題</button>
+            <span class="shortcut-hint">ショートカット: 1〜5選択 / ←→移動</span>
+            <button type="button" class="btn primary" id="btn-next">次の問題 →</button>
+          </div>
+        </div>
+
+        <aside class="nav-drawer panel" id="nav-drawer">
+          <div class="nav-drawer-head">
+            <h3>問題ナビゲーター</h3>
+            <span class="muted" id="nav-answered-count">0 / 100 解答済</span>
+          </div>
+          <div class="nav-legend">
+            <span><i class="dot cur"></i>現在</span>
+            <span><i class="dot done"></i>解答済</span>
+            <span><i class="dot flag"></i>見直し</span>
+          </div>
+          <div class="nav-grid" id="nav-grid"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================ -->
+    <!-- 結果レポートビュー -->
+    <!-- ============================ -->
+    <section class="result-view" id="result-view" hidden aria-label="採点結果">
+      <div class="panel result-hero" id="result-hero">
+        <div class="result-top">
+          <div>
+            <div class="result-kicker" id="result-kicker">本番CBT模試 採点結果</div>
+            <h2 class="result-score" id="result-score">0 / 440 点</h2>
+            <p class="result-sub" id="result-sub"></p>
+          </div>
+          <div class="result-verdict" id="result-verdict">合格</div>
+        </div>
+
+        <div class="result-breakdown" id="result-breakdown"></div>
+
+        <div class="row-actions" style="margin-top:1rem;">
+          <button type="button" class="btn primary" id="btn-result-retry-wrong">間違えた問題だけ復習</button>
+          <button type="button" class="btn" id="btn-result-back">トップへ戻る</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>分野別・科目別パフォーマンス</h3>
+        <div id="result-categories" class="cat-bars"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h3>全問の解答と解説</h3>
+          <div class="row-actions">
+            <button type="button" class="btn sm active-filter" data-rfilter="all">すべて</button>
+            <button type="button" class="btn sm" data-rfilter="wrong">不正解・部分点のみ</button>
+            <button type="button" class="btn sm" data-rfilter="flagged">フラグ付きのみ</button>
+          </div>
+        </div>
+        <div id="result-list" class="result-list"></div>
+      </div>
+    </section>
+
+    <footer class="panel foot">
+      <p id="data-disclaimer"></p>
+      <p>
+        学習履歴・ブックマーク・模擬試験の中断データはお使いのブラウザ（localStorage）にのみ保存されます。
+        参考：
+        <a href="https://www.jsda.or.jp/gaimuin/" target="_blank" rel="noopener">日本証券業協会（外務員資格試験）</a>
+        ·
+        <a href="https://www.prometric-jp.com/examinee/test_list/archives/1" target="_blank" rel="noopener">プロメトリック（CBT受験申込）</a>
+      </p>
+    </footer>
+  </main>
+
+  <!-- CBT 画面ソフトウェア電卓（本番同様の操作練習用） -->
+  <div class="calc-modal" id="calc-modal" hidden role="dialog" aria-label="CBTソフトウェア電卓">
+    <div class="calc-head">
+      <span>CBT画面電卓</span>
+      <button type="button" class="calc-close" id="calc-close" aria-label="電卓を閉じる">✕</button>
+    </div>
+    <div class="calc-expr" id="calc-expr"></div>
+    <div class="calc-display" id="calc-display">0</div>
+    <div class="calc-keys" id="calc-keys">
+      <button type="button" data-k="C" class="fn">C</button>
+      <button type="button" data-k="CE" class="fn">CE</button>
+      <button type="button" data-k="BS" class="fn">⌫</button>
+      <button type="button" data-k="/" class="op">÷</button>
+
+      <button type="button" data-k="7">7</button>
+      <button type="button" data-k="8">8</button>
+      <button type="button" data-k="9">9</button>
+      <button type="button" data-k="*" class="op">×</button>
+
+      <button type="button" data-k="4">4</button>
+      <button type="button" data-k="5">5</button>
+      <button type="button" data-k="6">6</button>
+      <button type="button" data-k="-" class="op">−</button>
+
+      <button type="button" data-k="1">1</button>
+      <button type="button" data-k="2">2</button>
+      <button type="button" data-k="3">3</button>
+      <button type="button" data-k="+" class="op">＋</button>
+
+      <button type="button" data-k="sign" class="fn">±</button>
+      <button type="button" data-k="0">0</button>
+      <button type="button" data-k=".">.</button>
+      <button type="button" data-k="=" class="eq">＝</button>
+
+      <button type="button" data-k="00" class="fn">00</button>
+      <button type="button" data-k="%" class="fn">%</button>
+      <button type="button" data-k="M+" class="fn">M+</button>
+      <button type="button" data-k="MR" class="fn">MR</button>
+    </div>
+    <div class="calc-foot muted">本番CBTでも私物電卓は持込不可・画面電卓を使用します</div>
+  </div>
+
+  <script src="./questions.js"></script>
+  <script src="./app.js"></script>
+  <script src="../theme.js"></script>
+</body>
+</html>
