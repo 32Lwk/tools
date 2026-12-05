@@ -130,11 +130,90 @@ h1 {
   border-radius: 12px;
   padding: 0.85rem 0.95rem 0.75rem;
   background: var(--bg);
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  font: inherit;
+  color: inherit;
 }
 
-.card h2 {
+.card:hover,
+.card:focus-visible {
+  border-color: var(--link);
+}
+
+.card .more {
+  margin: 0.55rem 0 0;
+  color: var(--link);
+  font-size: 0.85rem;
+}
+
+dialog#detail {
+  width: min(40rem, calc(100vw - 1.5rem));
+  max-height: min(88vh, 52rem);
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 0.8rem 1rem 1.1rem;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+dialog#detail::backdrop { background: rgba(0, 0, 0, 0.45); }
+
+.detail-bar { display: flex; justify-content: flex-end; }
+
+#detail-close {
+  font: inherit;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--fg);
+  border-radius: 999px;
+  padding: 0.25rem 0.7rem;
+  cursor: pointer;
+}
+
+.detail-kicker { color: var(--muted); font-size: 0.82rem; margin: 0; }
+#detail-body h2 { margin: 0.2rem 0 0.6rem; font-size: 1.35rem; }
+.detail-mean { margin: 0 0 0.8rem; }
+.detail-fig { margin: 0 0 0.9rem; }
+.detail-fig img { width: 100%; height: auto; display: block; border-radius: 12px; margin-top: 0.7rem; }
+.detail-fig figcaption { color: var(--muted); font-size: 0.85rem; margin-top: 0.35rem; }
+
+.diagram {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  gap: 0.45rem;
+  margin: 0;
+}
+
+.diagram .node {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.55rem 0.6rem 0.5rem;
+  background: var(--surface);
+}
+
+.diagram .node.on {
+  border-color: #0f6e6b;
+  background: color-mix(in srgb, #0f6e6b 14%, var(--bg));
+}
+
+.diagram .node strong { display: block; font-size: 0.95rem; }
+.diagram .node span { display: block; color: var(--muted); font-size: 0.78rem; margin-top: 0.2rem; }
+
+.diagram button.node {
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  width: 100%;
+}
+
+.card-title {
   margin: 0;
   font-size: 1.05rem;
+  font-weight: 700;
 }
 
 .kicker {

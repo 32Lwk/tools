@@ -41,6 +41,13 @@
     <section id="list" class="list"></section>
     <p id="empty" class="empty" hidden>該当する用語はありません。</p>
 
+    <dialog id="detail">
+      <div class="detail-bar">
+        <button type="button" id="detail-close">閉じる</button>
+      </div>
+      <div id="detail-body"></div>
+    </dialog>
+
     <p class="foot" id="sources">
       正解は解答そのもの、不正解は同じ解答群のひっかけ、不明は記号と結び付けられなかった語、本文はその問の文章に出た語です。
       2014年春より前は問番号が今と違うため、出題趣旨で同じ分野に揃えています。
@@ -49,6 +56,7 @@
   </main>
 
   <script src="../theme.js"></script>
+  <script src="clusters.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

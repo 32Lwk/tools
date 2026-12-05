@@ -2942,6 +2942,78 @@
    ]
   },
   {
+   "term": "根本原因",
+   "field": "service",
+   "group": "運用",
+   "mean": "インシデントを繰り返し起こしている、本当の原因。復旧のための回避策とは別に、問題管理で取り除く。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 0,
+   "body": 9,
+   "exams": [
+    {
+     "session": "2009秋",
+     "q": 11,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2014春",
+     "q": 10,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2014秋",
+     "q": 9,
+     "role": "body",
+     "field": "pm"
+    },
+    {
+     "session": "2014秋",
+     "q": 10,
+     "role": "correct",
+     "field": "service"
+    },
+    {
+     "session": "2016春",
+     "q": 9,
+     "role": "body",
+     "field": "pm"
+    },
+    {
+     "session": "2017春",
+     "q": 10,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2018秋",
+     "q": 10,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2020後期",
+     "q": 9,
+     "role": "body",
+     "field": "pm"
+    },
+    {
+     "session": "2022春",
+     "q": 10,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2025春",
+     "q": 11,
+     "role": "body",
+     "field": "audit"
+    }
+   ]
+  },
+  {
    "term": "減価償却",
    "field": "strategy",
    "group": "価格",
@@ -3722,6 +3794,66 @@
    ]
   },
   {
+   "term": "なりすまし",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "他人や正規のサーバのふりをして、情報を奪ったり通信に割り込んだりする。送信元アドレスを偽るスプーフィングや、通信路に入る中間者攻撃がその形。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 0,
+   "body": 8,
+   "exams": [
+    {
+     "session": "2012春",
+     "q": 4,
+     "role": "body",
+     "field": "pm"
+    },
+    {
+     "session": "2014春",
+     "q": 1,
+     "role": "body",
+     "field": "security"
+    },
+    {
+     "session": "2014春",
+     "q": 7,
+     "role": "body",
+     "field": "embedded"
+    },
+    {
+     "session": "2018秋",
+     "q": 1,
+     "role": "body",
+     "field": "security"
+    },
+    {
+     "session": "2022秋",
+     "q": 1,
+     "role": "body",
+     "field": "security"
+    },
+    {
+     "session": "2023春",
+     "q": 1,
+     "role": "body",
+     "field": "security"
+    },
+    {
+     "session": "2023秋",
+     "q": 1,
+     "role": "body",
+     "field": "security"
+    },
+    {
+     "session": "2024秋",
+     "q": 1,
+     "role": "body",
+     "field": "security"
+    }
+   ]
+  },
+  {
    "term": "ステークホルダ",
    "field": "pm",
    "group": "計画",
@@ -4022,6 +4154,66 @@
    ]
   },
   {
+   "term": "影響度",
+   "field": "service",
+   "group": "運用",
+   "mean": "障害が、事業や利用者にどれだけ広がるか。緊急度は、どれだけ急ぐか。優先度はこの2つから決める。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 0,
+   "body": 8,
+   "exams": [
+    {
+     "session": "2013春",
+     "q": 12,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2014春",
+     "q": 10,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2014秋",
+     "q": 9,
+     "role": "body",
+     "field": "pm"
+    },
+    {
+     "session": "2014秋",
+     "q": 10,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2016春",
+     "q": 2,
+     "role": "body",
+     "field": "strategy"
+    },
+    {
+     "session": "2017秋",
+     "q": 10,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2022春",
+     "q": 1,
+     "role": "body",
+     "field": "security"
+    },
+    {
+     "session": "2023春",
+     "q": 9,
+     "role": "body",
+     "field": "pm"
+    }
+   ]
+  },
+  {
    "term": "盗聴",
    "field": "security",
    "group": "対策",
@@ -4078,6 +4270,66 @@
      "q": 1,
      "role": "body",
      "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "緊急度",
+   "field": "service",
+   "group": "運用",
+   "mean": "どれだけ早く手を付ける必要があるか。影響が大きくても、待てるなら緊急度は低い。優先度は影響度と緊急度の組合せ。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 0,
+   "body": 8,
+   "exams": [
+    {
+     "session": "2011特別",
+     "q": 11,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2012春",
+     "q": 12,
+     "role": "body",
+     "field": "audit"
+    },
+    {
+     "session": "2013秋",
+     "q": 11,
+     "role": "body",
+     "field": "audit"
+    },
+    {
+     "session": "2014秋",
+     "q": 10,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2017秋",
+     "q": 10,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2021春",
+     "q": 10,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2022春",
+     "q": 10,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2025秋",
+     "q": 10,
+     "role": "body",
+     "field": "service"
     }
    ]
   },
@@ -4294,6 +4546,60 @@
      "q": 2,
      "role": "body",
      "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "フルバックアップ",
+   "field": "service",
+   "group": "継続",
+   "mean": "対象のデータを、その時点で全部コピーする。復旧は簡単だが、時間と容量がかかる。差分バックアップは、前回のフル以降の変更だけをコピーする。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 0,
+   "body": 7,
+   "exams": [
+    {
+     "session": "2010秋",
+     "q": 11,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2011特別",
+     "q": 3,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2012春",
+     "q": 11,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2016春",
+     "q": 2,
+     "role": "body",
+     "field": "strategy"
+    },
+    {
+     "session": "2017秋",
+     "q": 1,
+     "role": "body",
+     "field": "security"
+    },
+    {
+     "session": "2023春",
+     "q": 10,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2025春",
+     "q": 1,
+     "role": "body",
+     "field": "security"
     }
    ]
   },
@@ -5468,6 +5774,48 @@
    ]
   },
   {
+   "term": "保守性",
+   "field": "service",
+   "group": "継続",
+   "mean": "故障したときに、どれだけ早く直せるか。短さをMTTRで見る。故障しにくさは信頼性で、MTBFが長いほど高い。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "body": 4,
+   "exams": [
+    {
+     "session": "2019春",
+     "q": 10,
+     "role": "distractor",
+     "field": "service"
+    },
+    {
+     "session": "2023春",
+     "q": 10,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2023秋",
+     "q": 10,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2024秋",
+     "q": 11,
+     "role": "body",
+     "field": "audit"
+    },
+    {
+     "session": "2025春",
+     "q": 9,
+     "role": "body",
+     "field": "pm"
+    }
+   ]
+  },
+  {
    "term": "内部統制",
    "field": "audit",
    "group": "監査",
@@ -6160,6 +6508,42 @@
      "q": 2,
      "role": "body",
      "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "回避策",
+   "field": "service",
+   "group": "運用",
+   "mean": "原因を直す前に、利用者がとりあえず使えるようにする一時の手段。インシデント管理で使い、根治は問題管理に残す。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 0,
+   "body": 4,
+   "exams": [
+    {
+     "session": "2014春",
+     "q": 10,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2017春",
+     "q": 10,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2022春",
+     "q": 1,
+     "role": "body",
+     "field": "security"
+    },
+    {
+     "session": "2022春",
+     "q": 10,
+     "role": "body",
+     "field": "service"
     }
    ]
   },
@@ -8276,6 +8660,30 @@
    ]
   },
   {
+   "term": "ソルト",
+   "field": "security",
+   "group": "対策",
+   "mean": "パスワードをハッシュ化するとき、利用者ごとに足すランダムな値。同じパスワードでもハッシュが違い、漏れた一覧からの照合を難しくする。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 0,
+   "body": 2,
+   "exams": [
+    {
+     "session": "2019春",
+     "q": 1,
+     "role": "body",
+     "field": "security"
+    },
+    {
+     "session": "2024秋",
+     "q": 1,
+     "role": "body",
+     "field": "security"
+    }
+   ]
+  },
+  {
    "term": "ソーシャルエンジニアリング",
    "field": "security",
    "group": "攻撃",
@@ -8296,6 +8704,30 @@
      "q": 9,
      "role": "unknown",
      "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "ターゲティング",
+   "field": "strategy",
+   "group": "競争",
+   "mean": "分けた市場のうち、どこに資源を集中するかを決めること。全体を狙うマスと、狭いニッチがある。その前がセグメンテーション、その後がポジショニング。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "body": 1,
+   "exams": [
+    {
+     "session": "2016秋",
+     "q": 2,
+     "role": "unknown",
+     "field": "strategy"
+    },
+    {
+     "session": "2021秋",
+     "q": 2,
+     "role": "body",
+     "field": "strategy"
     }
    ]
   },
@@ -8584,6 +9016,30 @@
      "q": 1,
      "role": "body",
      "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "差分バックアップ",
+   "field": "service",
+   "group": "継続",
+   "mean": "直前のフルバックアップ以降に変わった分だけをコピーする。増分バックアップは、直前のバックアップ以降の変更だけなので、復旧には間の世代も要る。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 0,
+   "body": 2,
+   "exams": [
+    {
+     "session": "2010秋",
+     "q": 11,
+     "role": "body",
+     "field": "service"
+    },
+    {
+     "session": "2025春",
+     "q": 1,
+     "role": "body",
+     "field": "security"
     }
    ]
   },
@@ -9440,6 +9896,24 @@
    ]
   },
   {
+   "term": "セグメンテーション",
+   "field": "strategy",
+   "group": "競争",
+   "mean": "市場を、ニーズが似た塊に分けること。分け方は地理、人口、心理、行動の4変数。分けたあと、どこを狙うかがターゲティング、どう覚えられるかがポジショニング。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "body": 0,
+   "exams": [
+    {
+     "session": "2016秋",
+     "q": 2,
+     "role": "unknown",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
    "term": "セッションハイジャック",
    "field": "security",
    "group": "攻撃",
@@ -9922,6 +10396,24 @@
      "q": 11,
      "role": "correct",
      "field": "audit"
+    }
+   ]
+  },
+  {
+   "term": "需要管理",
+   "field": "service",
+   "group": "運用",
+   "mean": "利用の山と谷をならし、必要な容量を予測する活動。容量そのものを用意するのがキャパシティ管理。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 0,
+   "body": 1,
+   "exams": [
+    {
+     "session": "2016春",
+     "q": 10,
+     "role": "body",
+     "field": "service"
     }
    ]
   }

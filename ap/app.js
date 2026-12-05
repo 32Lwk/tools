@@ -80,6 +80,107 @@
     return blob.indexOf(needle) !== -1;
   }
 
+  var byTerm = {};
+  var clusterOf = {};
+  var dialog = document.getElementById("detail");
+  var detailBody = document.getElementById("detail-body");
+
+  function firstSentence(text) {
+    var s = (text || "").split("。")[0];
+    return s.length > 42 ? s.slice(0, 42) + "…" : s;
+  }
+
+  function clusterFor(term) {
+    return clusterOf[term] || { title: term, caption: firstSentence(byTerm[term].mean), terms: [term] };
+  }
+
+  function openDetail(termName) {
+    var t = byTerm[termName];
+    if (!t) return;
+    var names = {};
+    data.fields.forEach(function (f) { names[f.id] = f.name; });
+    var cluster = clusterFor(termName);
+    detailBody.innerHTML = "";
+    var kicker = document.createElement("p");
+    kicker.className = "detail-kicker";
+    kicker.textContent = names[t.field] + " / " + t.group + " / " + cluster.title;
+    var h = document.createElement("h2");
+    h.textContent = t.term;
+    var mean = document.createElement("p");
+    mean.className = "detail-mean";
+    mean.textContent = t.mean;
+    var fig = document.createElement("figure");
+    fig.className = "detail-fig";
+    var grid = document.createElement("div");
+    grid.className = "diagram";
+    var members = cluster.terms.filter(function (name) { return byTerm[name]; });
+    if (members.length === 1) {
+      t.mean.split("。").filter(Boolean).slice(0, 3).forEach(function (sentence, i) {
+        var node = document.createElement("div");
+        node.className = "node" + (i === 0 ? " on" : "");
+        var strong = document.createElement("strong");
+        strong.textContent = i === 0 ? t.term : "ここを見る";
+        var span = document.createElement("span");
+        span.textContent = sentence;
+        node.appendChild(strong);
+        node.appendChild(span);
+        grid.appendChild(node);
+      });
+    } else {
+      members.forEach(function (name) {
+        var node = document.createElement("button");
+        node.type = "button";
+        node.className = "node" + (name === t.term ? " on" : "");
+        var strong = document.createElement("strong");
+        strong.textContent = name;
+        var span = document.createElement("span");
+        span.textContent = firstSentence(byTerm[name].mean);
+        node.appendChild(strong);
+        node.appendChild(span);
+        node.addEventListener("click", function () { openDetail(name); });
+        grid.appendChild(node);
+      });
+    }
+    var cap = document.createElement("figcaption");
+    cap.textContent = cluster.caption || "";
+    fig.appendChild(grid);
+    if (cluster.src) {
+      var img = document.createElement("img");
+      img.src = cluster.src;
+      img.alt = cluster.caption || cluster.title;
+      fig.appendChild(img);
+    }
+    fig.appendChild(cap);
+    var pills = document.createElement("div");
+    pills.className = "pills";
+    [
+      ["正解 " + t.correct, "ok"],
+      ["不正解 " + t.distractor, "ng"],
+      ["不明 " + t.unknown, ""],
+      ["本文 " + (t.body || 0), ""],
+    ].forEach(function (pair) {
+      var s = document.createElement("span");
+      s.className = "pill " + pair[1];
+      s.textContent = pair[0];
+      pills.appendChild(s);
+    });
+    var exams = document.createElement("ul");
+    exams.className = "exams";
+    t.exams.forEach(function (e) {
+      var li = document.createElement("li");
+      var extra = e.field !== t.field ? "・" + names[e.field] : "";
+      li.textContent = e.session + "問" + e.q + "（" + roleLabel(e.role) + extra + "）";
+      exams.appendChild(li);
+    });
+    detailBody.appendChild(kicker);
+    detailBody.appendChild(h);
+    detailBody.appendChild(mean);
+    detailBody.appendChild(fig);
+    detailBody.appendChild(pills);
+    detailBody.appendChild(exams);
+    if (!dialog.open) dialog.showModal();
+  }
+
   function render() {
     var needle = qEl.value.trim().toLowerCase();
     var rows = data.terms.filter(function (t) { return matches(t, needle); });
@@ -100,12 +201,15 @@
     var names = {};
     data.fields.forEach(function (f) { names[f.id] = f.name; });
     rows.forEach(function (t) {
-      var card = document.createElement("article");
+      var card = document.createElement("button");
+      card.type = "button";
       card.className = "card";
+      card.addEventListener("click", function () { openDetail(t.term); });
       var kicker = document.createElement("div");
       kicker.className = "kicker";
       kicker.textContent = names[t.field] + " / " + t.group;
-      var h = document.createElement("h2");
+      var h = document.createElement("p");
+      h.className = "card-title";
       h.textContent = t.term;
       var mean = document.createElement("p");
       mean.className = "mean";
@@ -134,8 +238,12 @@
       card.appendChild(kicker);
       card.appendChild(h);
       card.appendChild(mean);
+      var more = document.createElement("p");
+      more.className = "more";
+      more.textContent = "図と詳しい意味";
       card.appendChild(pills);
       card.appendChild(exams);
+      card.appendChild(more);
       listEl.appendChild(card);
     });
   }
@@ -144,6 +252,14 @@
     .then(function (r) { return r.json(); })
     .then(function (json) {
       data = json;
+      byTerm = {};
+      clusterOf = {};
+      data.terms.forEach(function (t) { byTerm[t.term] = t; });
+      (window.AP_CLUSTERS || []).forEach(function (cluster) {
+        cluster.terms.forEach(function (name) {
+          if (!clusterOf[name]) clusterOf[name] = cluster;
+        });
+      });
       renderChips();
       render();
       var foot = document.getElementById("sources");
@@ -162,4 +278,7 @@
 
   qEl.addEventListener("input", render);
   sortEl.addEventListener("change", render);
+  document.getElementById("detail-close").addEventListener("click", function () {
+    dialog.close();
+  });
 })();
