@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" role="img">
+<style>
+  text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; fill: #1c2430; }
+  .t { font-size: 22px; font-weight: 700; }
+  .s { font-size: 13px; fill: #526072; }
+  .b { font-size: 16px; font-weight: 700; }
+  .m { font-size: 13px; fill: #334155; }
+  .ax { font-size: 13px; font-weight: 700; fill: #0f6e6b; }
+</style>
+<rect width="100%" height="100%" rx="16" fill="#f6f7f4"/>
+
+    <text x="440" y="40" text-anchor="middle" class="t">PPM（成長率 × シェア）</text>
+    <text x="440" y="64" text-anchor="middle" class="s">相対シェアは左が高い。花形は左上。</text>
+    <text x="250" y="110" text-anchor="middle" class="ax">相対シェア 高</text>
+    <text x="630" y="110" text-anchor="middle" class="ax">相対シェア 低</text>
+    <text x="70" y="230" text-anchor="middle" class="ax">成長率</text>
+    <text x="70" y="252" text-anchor="middle" class="ax">高</text>
+    <text x="70" y="400" text-anchor="middle" class="ax">成長率</text>
+    <text x="70" y="422" text-anchor="middle" class="ax">低</text>
+    <rect x="130" y="120" width="300" height="150" rx="10" fill="#e7f4f1" stroke="#c5cdd6"/>
+    <text x="280" y="185" text-anchor="middle" class="b">花形</text>
+    <text x="280" y="210" text-anchor="middle" class="m">成長もシェアも高い</text>
+    <rect x="450" y="120" width="300" height="150" rx="10" fill="#fbf3e4" stroke="#c5cdd6"/>
+    <text x="600" y="185" text-anchor="middle" class="b">問題児</text>
+    <text x="600" y="210" text-anchor="middle" class="m">成長は高いがシェアは低い</text>
+    <rect x="130" y="290" width="300" height="150" rx="10" fill="#e8eef8" stroke="#c5cdd6"/>
+    <text x="280" y="355" text-anchor="middle" class="b">金のなる木</text>
+    <text x="280" y="380" text-anchor="middle" class="m">シェアは高いが成長は低い</text>
+    <rect x="450" y="290" width="300" height="150" rx="10" fill="#f3f4f6" stroke="#c5cdd6"/>
+    <text x="600" y="355" text-anchor="middle" class="b">負け犬</text>
+    <text x="600" y="380" text-anchor="middle" class="m">成長もシェアも低い</text>
+    </svg>

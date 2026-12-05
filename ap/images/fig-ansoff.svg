@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" role="img">
+<style>
+  text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; fill: #1c2430; }
+  .t { font-size: 22px; font-weight: 700; }
+  .s { font-size: 13px; fill: #526072; }
+  .b { font-size: 16px; font-weight: 700; }
+  .m { font-size: 13px; fill: #334155; }
+  .ax { font-size: 13px; font-weight: 700; fill: #0f6e6b; }
+</style>
+<rect width="100%" height="100%" rx="16" fill="#f6f7f4"/>
+
+    <text x="440" y="40" text-anchor="middle" class="t">市場 × 製品</text>
+    <text x="440" y="64" text-anchor="middle" class="s">既存どうしが市場浸透。両方新しいのが多角化。</text>
+    <text x="300" y="110" text-anchor="middle" class="ax">製品 既存</text>
+    <text x="620" y="110" text-anchor="middle" class="ax">製品 新規</text>
+    <text x="70" y="200" text-anchor="middle" class="ax">市場</text>
+    <text x="70" y="222" text-anchor="middle" class="ax">既存</text>
+    <text x="70" y="350" text-anchor="middle" class="ax">市場</text>
+    <text x="70" y="372" text-anchor="middle" class="ax">新規</text>
+    <rect x="140" y="130" width="300" height="140" rx="10" fill="#e7f4f1" stroke="#c5cdd6"/>
+    <text x="290" y="195" text-anchor="middle" class="b">市場浸透</text>
+    <text x="290" y="220" text-anchor="middle" class="m">今の客に今の製品を深く</text>
+    <rect x="460" y="130" width="300" height="140" rx="10" fill="#e8eef8" stroke="#c5cdd6"/>
+    <text x="610" y="195" text-anchor="middle" class="b">新製品開発</text>
+    <text x="610" y="220" text-anchor="middle" class="m">今の客に新しい製品</text>
+    <rect x="140" y="290" width="300" height="140" rx="10" fill="#fbf3e4" stroke="#c5cdd6"/>
+    <text x="290" y="355" text-anchor="middle" class="b">新市場開拓</text>
+    <text x="290" y="380" text-anchor="middle" class="m">新しい客に今の製品</text>
+    <rect x="460" y="290" width="300" height="140" rx="10" fill="#fdecec" stroke="#c5cdd6"/>
+    <text x="610" y="355" text-anchor="middle" class="b">多角化</text>
+    <text x="610" y="380" text-anchor="middle" class="m">新しい客に新しい製品</text>
+    </svg>

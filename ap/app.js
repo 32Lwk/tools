@@ -9,22 +9,14 @@
   var emptyEl = document.getElementById("empty");
   var sortEl = document.getElementById("sort");
 
-  var captions = {
-    "images/ap-security-models.jpg": "境界防御は入口で止め、ゼロトラストは毎回確認する。",
-    "images/ap-security-attacks.jpg": "人をだます、アプリを突く、通信を乱す。",
-    "images/ap-strategy-frameworks.jpg": "SWOT、3C、PPM、ファイブフォース。売り手は1つ。",
-    "images/ap-pm-models.jpg": "開発モデルと、作業分解、余裕のない最長経路。",
-    "images/ap-itsm-flow.jpg": "窓口のあと、復旧できない事案は問題管理へ上げる。",
-    "images/ap-audit-flow.jpg": "手続で証拠を集め、逸脱は指摘として残す。",
-  };
-
   function total(t) {
-    return t.correct + t.distractor + t.unknown;
+    return t.correct + t.distractor + t.unknown + (t.body || 0);
   }
 
   function roleLabel(role) {
     if (role === "correct") return "正";
     if (role === "distractor") return "誤";
+    if (role === "body") return "本文";
     return "不明";
   }
 
@@ -63,13 +55,15 @@
       return;
     }
     figuresEl.hidden = false;
-    chosen[0].images.forEach(function (src) {
+    chosen[0].images.forEach(function (item) {
+      var src = typeof item === "string" ? item : item.src;
+      var caption = typeof item === "string" ? chosen[0].blurb : item.caption;
       var fig = document.createElement("figure");
       var img = document.createElement("img");
       img.src = src;
-      img.alt = captions[src] || chosen[0].name;
+      img.alt = caption || chosen[0].name;
       var cap = document.createElement("figcaption");
-      cap.textContent = (captions[src] || "") + " " + chosen[0].blurb;
+      cap.textContent = caption;
       fig.appendChild(img);
       fig.appendChild(cap);
       figuresEl.appendChild(fig);
@@ -122,6 +116,7 @@
         ["正解 " + t.correct, "ok"],
         ["不正解 " + t.distractor, "ng"],
         ["不明 " + t.unknown, ""],
+        ["本文 " + (t.body || 0), ""],
       ].forEach(function (pair) {
         var s = document.createElement("span");
         s.className = "pill " + pair[1];
@@ -151,6 +146,14 @@
       data = json;
       renderChips();
       render();
+      var foot = document.getElementById("sources");
+      (data.sources || []).forEach(function (s) {
+        foot.appendChild(document.createTextNode(" "));
+        var a = document.createElement("a");
+        a.href = s.url;
+        a.textContent = s.title;
+        foot.appendChild(a);
+      });
     })
     .catch(function () {
       emptyEl.hidden = false;

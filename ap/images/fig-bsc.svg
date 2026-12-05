@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img">
+<style>
+  text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; fill: #1c2430; }
+  .t { font-size: 22px; font-weight: 700; }
+  .s { font-size: 13px; fill: #526072; }
+  .b { font-size: 16px; font-weight: 700; }
+  .m { font-size: 13px; fill: #334155; }
+  .ax { font-size: 13px; font-weight: 700; fill: #0f6e6b; }
+</style>
+<rect width="100%" height="100%" rx="16" fill="#f6f7f4"/>
+
+    <text x="360" y="40" text-anchor="middle" class="t">バランススコアカード</text>
+    <text x="360" y="64" text-anchor="middle" class="s">4つの視点。下を土台にして覚える。試験は名前と、何を測るかを問う。</text>
+    <rect x="160" y="90" width="400" height="80" rx="10" fill="#e7f4f1" stroke="#c5cdd6"/>
+    <text x="360" y="126" text-anchor="middle" class="b">財務</text>
+    <text x="360" y="150" text-anchor="middle" class="m">売上・利益などの結果</text>
+    <rect x="160" y="190" width="400" height="80" rx="10" fill="#e8eef8" stroke="#c5cdd6"/>
+    <text x="360" y="226" text-anchor="middle" class="b">顧客</text>
+    <text x="360" y="250" text-anchor="middle" class="m">誰にどんな価値を届けるか</text>
+    <rect x="160" y="290" width="400" height="80" rx="10" fill="#fbf3e4" stroke="#c5cdd6"/>
+    <text x="360" y="326" text-anchor="middle" class="b">業務プロセス</text>
+    <text x="360" y="350" text-anchor="middle" class="m">どの仕事を優れている状態にするか</text>
+    <rect x="160" y="390" width="400" height="80" rx="10" fill="#f3e8f4" stroke="#c5cdd6"/>
+    <text x="360" y="426" text-anchor="middle" class="b">学習と成長</text>
+    <text x="360" y="450" text-anchor="middle" class="m">人・情報・組織の土台</text>
+    </svg>

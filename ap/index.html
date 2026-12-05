@@ -13,7 +13,7 @@
     <div class="top-inner">
       <a class="back" href="../">← tools</a>
       <h1>応用情報 午後の知識用語</h1>
-      <p class="lead">2009年春〜2025年秋。セキュリティ、経営戦略、組込み、プロジェクト、サービス、監査で、用語を選ぶ問題と用語を書かせる問題だけを集計しています。問題文そのものは載せていません。</p>
+      <p class="lead">2009年春〜2025年秋。セキュリティ、経営戦略、組込み、プロジェクト、サービス、監査で、解答になった語と、問題文に出た専門用語をまとめています。意味は公開資料で枠組みを確認して書いています。図は定番の型を、同じ配置で描き起こしたものです。</p>
     </div>
   </header>
 
@@ -29,8 +29,8 @@
         <label class="sort">
           並び
           <select id="sort">
-            <option value="total">出題回数</option>
             <option value="correct">正解回数</option>
+            <option value="total">出題回数</option>
             <option value="name">名前</option>
           </select>
         </label>
@@ -41,9 +41,10 @@
     <section id="list" class="list"></section>
     <p id="empty" class="empty" hidden>該当する用語はありません。</p>
 
-    <p class="foot">
-      正解は解答そのもの、不正解は同じ解答群のひっかけ、不明は記号と結び付けられなかった語です。
+    <p class="foot" id="sources">
+      正解は解答そのもの、不正解は同じ解答群のひっかけ、不明は記号と結び付けられなかった語、本文はその問の文章に出た語です。
       2014年春より前は問番号が今と違うため、出題趣旨で同じ分野に揃えています。
+      図の配置は SWOT、PPM、ファイブフォース、バリューチェーン、バランススコアカード、EVM、ITIL、事業継続計画などの公開資料で確認しています。
     </p>
   </main>
 

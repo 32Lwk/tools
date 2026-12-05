@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" role="img">
+<style>
+  text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; fill: #1c2430; }
+  .t { font-size: 22px; font-weight: 700; }
+  .s { font-size: 13px; fill: #526072; }
+  .b { font-size: 16px; font-weight: 700; }
+  .m { font-size: 13px; fill: #334155; }
+  .ax { font-size: 13px; font-weight: 700; fill: #0f6e6b; }
+</style>
+<rect width="100%" height="100%" rx="16" fill="#f6f7f4"/>
+
+    <text x="460" y="40" text-anchor="middle" class="t">サービスマネジメント</text>
+    <text x="460" y="64" text-anchor="middle" class="s">まず復旧。原因の根治は問題管理。本番へ出す前に変更を承認する。</text>
+    <rect x="30" y="100" width="160" height="80" rx="10" fill="#e8eef8" stroke="#c5cdd6"/>
+    <text x="110" y="146" text-anchor="middle" class="b">利用者</text>
+    <rect x="220" y="100" width="180" height="80" rx="10" fill="#e7f4f1" stroke="#c5cdd6"/>
+    <text x="310" y="138" text-anchor="middle" class="b">サービスデスク</text>
+    <text x="310" y="160" text-anchor="middle" class="m">SPOC</text>
+    <rect x="430" y="100" width="200" height="80" rx="10" fill="#fbf3e4" stroke="#c5cdd6"/>
+    <text x="530" y="138" text-anchor="middle" class="b">インシデント管理</text>
+    <text x="530" y="160" text-anchor="middle" class="m">まず戻す</text>
+    <rect x="660" y="100" width="220" height="80" rx="10" fill="#fdecec" stroke="#c5cdd6"/>
+    <text x="770" y="138" text-anchor="middle" class="b">問題管理</text>
+    <text x="770" y="160" text-anchor="middle" class="m">原因を絶つ</text>
+    <rect x="220" y="240" width="200" height="80" rx="10" fill="#e8eef8" stroke="#c5cdd6"/>
+    <text x="320" y="278" text-anchor="middle" class="b">RFC 変更要求</text>
+    <rect x="450" y="240" width="180" height="80" rx="10" fill="#e7f4f1" stroke="#c5cdd6"/>
+    <text x="540" y="278" text-anchor="middle" class="b">CAB 承認</text>
+    <rect x="660" y="240" width="220" height="80" rx="10" fill="#fbf3e4" stroke="#c5cdd6"/>
+    <text x="770" y="278" text-anchor="middle" class="b">リリース</text>
+    <text x="460" y="370" text-anchor="middle" class="s">構成の関係は CMDB。合意した水準は SLA。</text>
+    </svg>

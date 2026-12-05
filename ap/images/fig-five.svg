@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" role="img">
+<style>
+  text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; fill: #1c2430; }
+  .t { font-size: 22px; font-weight: 700; }
+  .s { font-size: 13px; fill: #526072; }
+  .b { font-size: 16px; font-weight: 700; }
+  .m { font-size: 13px; fill: #334155; }
+  .ax { font-size: 13px; font-weight: 700; fill: #0f6e6b; }
+</style>
+<rect width="100%" height="100%" rx="16" fill="#f6f7f4"/>
+
+    <text x="440" y="40" text-anchor="middle" class="t">ファイブフォース</text>
+    <text x="440" y="64" text-anchor="middle" class="s">圧力は5つ。売り手と買い手は各1つ。</text>
+    <rect x="300" y="90" width="280" height="70" rx="10" fill="#fbf3e4" stroke="#c5cdd6"/>
+    <text x="440" y="132" text-anchor="middle" class="b">新規参入の脅威</text>
+    <rect x="40" y="210" width="220" height="90" rx="10" fill="#e8eef8" stroke="#c5cdd6"/>
+    <text x="150" y="250" text-anchor="middle" class="b">売り手の交渉力</text>
+    <text x="150" y="274" text-anchor="middle" class="m">供給者は1か所</text>
+    <rect x="300" y="200" width="280" height="120" rx="10" fill="#e7f4f1" stroke="#c5cdd6"/>
+    <text x="440" y="255" text-anchor="middle" class="b">業界内の競合</text>
+    <text x="440" y="280" text-anchor="middle" class="m">既存同士の争い</text>
+    <rect x="620" y="210" width="220" height="90" rx="10" fill="#e8eef8" stroke="#c5cdd6"/>
+    <text x="730" y="250" text-anchor="middle" class="b">買い手の交渉力</text>
+    <text x="730" y="274" text-anchor="middle" class="m">顧客は1か所</text>
+    <rect x="300" y="370" width="280" height="70" rx="10" fill="#fdecec" stroke="#c5cdd6"/>
+    <text x="440" y="412" text-anchor="middle" class="b">代替品の脅威</text>
+    </svg>

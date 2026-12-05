@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" role="img">
+<style>
+  text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; fill: #1c2430; }
+  .t { font-size: 22px; font-weight: 700; }
+  .s { font-size: 13px; fill: #526072; }
+  .b { font-size: 16px; font-weight: 700; }
+  .m { font-size: 13px; fill: #334155; }
+  .ax { font-size: 13px; font-weight: 700; fill: #0f6e6b; }
+</style>
+<rect width="100%" height="100%" rx="16" fill="#f6f7f4"/>
+
+    <text x="440" y="40" text-anchor="middle" class="t">プロダクトライフサイクル</text>
+    <text x="440" y="64" text-anchor="middle" class="s">売上の山。導入で認知、成熟でシェアの維持。</text>
+    <path d="M80 250 C 180 250, 200 80, 320 80 C 460 80, 500 140, 620 160 C 740 180, 760 240, 820 250" fill="none" stroke="#0f6e6b" stroke-width="4"/>
+    <line x1="80" y1="260" x2="830" y2="260" stroke="#c5cdd6"/>
+    <text x="150" y="300" text-anchor="middle" class="b">導入期</text>
+    <text x="310" y="300" text-anchor="middle" class="b">成長期</text>
+    <text x="520" y="300" text-anchor="middle" class="b">成熟期</text>
+    <text x="730" y="300" text-anchor="middle" class="b">衰退期</text>
+    </svg>

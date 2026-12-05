@@ -37,6 +37,8 @@ h1 {
   font-size: 0.92rem;
 }
 
+.foot a { color: var(--link); }
+
 .lead { margin: 0; }
 
 .panel {

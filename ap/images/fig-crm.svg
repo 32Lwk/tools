@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" role="img">
+<style>
+  text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; fill: #1c2430; }
+  .t { font-size: 22px; font-weight: 700; }
+  .s { font-size: 13px; fill: #526072; }
+  .b { font-size: 16px; font-weight: 700; }
+  .m { font-size: 13px; fill: #334155; }
+  .ax { font-size: 13px; font-weight: 700; fill: #0f6e6b; }
+</style>
+<rect width="100%" height="100%" rx="16" fill="#f6f7f4"/>
+
+    <text x="440" y="40" text-anchor="middle" class="t">ERP・CRM・SFA</text>
+    <text x="440" y="64" text-anchor="middle" class="s">ERPは社内の基幹。CRMは顧客。SFAはその中の営業。</text>
+    <rect x="40" y="110" width="250" height="160" rx="10" fill="#e8eef8" stroke="#c5cdd6"/>
+    <text x="165" y="175" text-anchor="middle" class="b">ERP</text>
+    <text x="165" y="205" text-anchor="middle" class="m">会計・在庫・販売・生産</text>
+    <rect x="320" y="110" width="250" height="160" rx="10" fill="#e7f4f1" stroke="#c5cdd6"/>
+    <text x="445" y="175" text-anchor="middle" class="b">CRM</text>
+    <text x="445" y="205" text-anchor="middle" class="m">顧客との接点を残す</text>
+    <rect x="600" y="110" width="240" height="160" rx="10" fill="#fbf3e4" stroke="#c5cdd6"/>
+    <text x="720" y="175" text-anchor="middle" class="b">SFA</text>
+    <text x="720" y="205" text-anchor="middle" class="m">案件と営業活動</text>
+    </svg>
