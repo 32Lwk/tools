@@ -1,0 +1,162 @@
+(function () {
+  var data = null;
+  var field = "all";
+  var qEl = document.getElementById("q");
+  var fieldsEl = document.getElementById("fields");
+  var listEl = document.getElementById("list");
+  var figuresEl = document.getElementById("figures");
+  var countEl = document.getElementById("count");
+  var emptyEl = document.getElementById("empty");
+  var sortEl = document.getElementById("sort");
+
+  var captions = {
+    "images/ap-security-models.jpg": "境界防御は入口で止め、ゼロトラストは毎回確認する。",
+    "images/ap-security-attacks.jpg": "人をだます、アプリを突く、通信を乱す。",
+    "images/ap-strategy-frameworks.jpg": "SWOT、3C、PPM、ファイブフォース。売り手は1つ。",
+    "images/ap-pm-models.jpg": "開発モデルと、作業分解、余裕のない最長経路。",
+    "images/ap-itsm-flow.jpg": "窓口のあと、復旧できない事案は問題管理へ上げる。",
+    "images/ap-audit-flow.jpg": "手続で証拠を集め、逸脱は指摘として残す。",
+  };
+
+  function total(t) {
+    return t.correct + t.distractor + t.unknown;
+  }
+
+  function roleLabel(role) {
+    if (role === "correct") return "正";
+    if (role === "distractor") return "誤";
+    return "不明";
+  }
+
+  function renderChips() {
+    var all = document.createElement("button");
+    all.type = "button";
+    all.className = "chip";
+    all.textContent = "すべて";
+    all.setAttribute("aria-pressed", field === "all" ? "true" : "false");
+    all.addEventListener("click", function () {
+      field = "all";
+      render();
+    });
+    fieldsEl.appendChild(all);
+    data.fields.forEach(function (f) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "chip";
+      b.textContent = f.name;
+      b.setAttribute("aria-pressed", field === f.id ? "true" : "false");
+      b.addEventListener("click", function () {
+        field = f.id;
+        render();
+      });
+      fieldsEl.appendChild(b);
+    });
+  }
+
+  function renderFigures() {
+    figuresEl.innerHTML = "";
+    var chosen = data.fields.filter(function (f) {
+      return field === "all" ? false : f.id === field;
+    });
+    if (!chosen.length || !chosen[0].images.length) {
+      figuresEl.hidden = true;
+      return;
+    }
+    figuresEl.hidden = false;
+    chosen[0].images.forEach(function (src) {
+      var fig = document.createElement("figure");
+      var img = document.createElement("img");
+      img.src = src;
+      img.alt = captions[src] || chosen[0].name;
+      var cap = document.createElement("figcaption");
+      cap.textContent = (captions[src] || "") + " " + chosen[0].blurb;
+      fig.appendChild(img);
+      fig.appendChild(cap);
+      figuresEl.appendChild(fig);
+    });
+  }
+
+  function matches(t, needle) {
+    if (field !== "all" && t.field !== field) return false;
+    if (!needle) return true;
+    var blob = [t.term, t.mean, t.group]
+      .concat(t.exams.map(function (e) { return e.session + "問" + e.q; }))
+      .join(" ")
+      .toLowerCase();
+    return blob.indexOf(needle) !== -1;
+  }
+
+  function render() {
+    var needle = qEl.value.trim().toLowerCase();
+    var rows = data.terms.filter(function (t) { return matches(t, needle); });
+    var mode = sortEl.value;
+    rows.sort(function (a, b) {
+      if (mode === "name") return a.term.localeCompare(b.term, "ja");
+      if (mode === "correct") return b.correct - a.correct || total(b) - total(a);
+      return total(b) - total(a) || b.correct - a.correct;
+    });
+    fieldsEl.querySelectorAll(".chip").forEach(function (chip, i) {
+      var id = i === 0 ? "all" : data.fields[i - 1].id;
+      chip.setAttribute("aria-pressed", id === field ? "true" : "false");
+    });
+    renderFigures();
+    countEl.textContent = rows.length + " 語";
+    listEl.innerHTML = "";
+    emptyEl.hidden = rows.length !== 0;
+    var names = {};
+    data.fields.forEach(function (f) { names[f.id] = f.name; });
+    rows.forEach(function (t) {
+      var card = document.createElement("article");
+      card.className = "card";
+      var kicker = document.createElement("div");
+      kicker.className = "kicker";
+      kicker.textContent = names[t.field] + " / " + t.group;
+      var h = document.createElement("h2");
+      h.textContent = t.term;
+      var mean = document.createElement("p");
+      mean.className = "mean";
+      mean.textContent = t.mean;
+      var pills = document.createElement("div");
+      pills.className = "pills";
+      [
+        ["正解 " + t.correct, "ok"],
+        ["不正解 " + t.distractor, "ng"],
+        ["不明 " + t.unknown, ""],
+      ].forEach(function (pair) {
+        var s = document.createElement("span");
+        s.className = "pill " + pair[1];
+        s.textContent = pair[0];
+        pills.appendChild(s);
+      });
+      var exams = document.createElement("ul");
+      exams.className = "exams";
+      t.exams.forEach(function (e) {
+        var li = document.createElement("li");
+        var extra = e.field !== t.field ? "・" + names[e.field] : "";
+        li.textContent = e.session + "問" + e.q + "（" + roleLabel(e.role) + extra + "）";
+        exams.appendChild(li);
+      });
+      card.appendChild(kicker);
+      card.appendChild(h);
+      card.appendChild(mean);
+      card.appendChild(pills);
+      card.appendChild(exams);
+      listEl.appendChild(card);
+    });
+  }
+
+  fetch("data.json")
+    .then(function (r) { return r.json(); })
+    .then(function (json) {
+      data = json;
+      renderChips();
+      render();
+    })
+    .catch(function () {
+      emptyEl.hidden = false;
+      emptyEl.textContent = "用語データを読み込めませんでした。";
+    });
+
+  qEl.addEventListener("input", render);
+  sortEl.addEventListener("change", render);
+})();

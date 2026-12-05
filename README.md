@@ -17,6 +17,7 @@
 | [`/equiv-concrete/`](./equiv-concrete/) | コンクリート組成→λ、KEK土壌→等価コンクリート厚 | — |
 | [`/tunnel-ceiling-d200/`](./tunnel-ceiling-d200/) | トンネル天井深さ 200 cm：床中央 vs 壁際中性子スペクトル | [web-phits](https://github.com/32Lwk/web-phits) |
 | [`/barcode/`](./barcode/) | JANバーコード生成 | — |
+| [`/ap/`](./ap/) | 応用情報 午後の知識用語（6分野・2009春〜2025秋） | — |
 
 ## `laue/` の更新
 

@@ -1,0 +1,2851 @@
+{
+ "updated": "2026-12-05",
+ "range": "2009春〜2025秋",
+ "fields": [
+  {
+   "id": "security",
+   "name": "情報セキュリティ",
+   "blurb": "境界で守るか毎回確認するか、どの攻撃か、どの製品で検知するか。",
+   "images": [
+    "images/ap-security-models.jpg",
+    "images/ap-security-attacks.jpg"
+   ]
+  },
+  {
+   "id": "strategy",
+   "name": "経営戦略",
+   "blurb": "枠組みの名前と、その中身（変数、象限、価格の付け方）。",
+   "images": [
+    "images/ap-strategy-frameworks.jpg"
+   ]
+  },
+  {
+   "id": "pm",
+   "name": "プロジェクトマネジメント",
+   "blurb": "開発モデル、作業の分解、期間の縮め方。",
+   "images": [
+    "images/ap-pm-models.jpg"
+   ]
+  },
+  {
+   "id": "service",
+   "name": "サービスマネジメント",
+   "blurb": "窓口、合意、構成情報、インシデントから変更までの流れ。",
+   "images": [
+    "images/ap-itsm-flow.jpg"
+   ]
+  },
+  {
+   "id": "audit",
+   "name": "システム監査",
+   "blurb": "手続、証拠、指摘。何を見て何を残すか。",
+   "images": [
+    "images/ap-audit-flow.jpg"
+   ]
+  },
+  {
+   "id": "embedded",
+   "name": "組込みシステム開発",
+   "blurb": "用語の選択は少ない。繰り返したのは優先度。",
+   "images": []
+  }
+ ],
+ "terms": [
+  {
+   "term": "SQLインジェクション",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "入力にSQLを混ぜ、データベースを不正に操作する攻撃。",
+   "correct": 2,
+   "distractor": 1,
+   "unknown": 3,
+   "exams": [
+    {
+     "session": "2009春",
+     "q": 9,
+     "role": "unknown",
+     "field": "security"
+    },
+    {
+     "session": "2011特別",
+     "q": 9,
+     "role": "unknown",
+     "field": "security"
+    },
+    {
+     "session": "2013春",
+     "q": 9,
+     "role": "correct",
+     "field": "security"
+    },
+    {
+     "session": "2013秋",
+     "q": 8,
+     "role": "distractor",
+     "field": "security"
+    },
+    {
+     "session": "2018秋",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    },
+    {
+     "session": "2021春",
+     "q": 1,
+     "role": "unknown",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "可用性",
+   "field": "service",
+   "group": "運用",
+   "mean": "使いたいときにサービスが使える度合い。停止時間の短さで見る。",
+   "correct": 3,
+   "distractor": 3,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2013秋",
+     "q": 10,
+     "role": "correct",
+     "field": "service"
+    },
+    {
+     "session": "2015春",
+     "q": 10,
+     "role": "correct",
+     "field": "service"
+    },
+    {
+     "session": "2016春",
+     "q": 11,
+     "role": "distractor",
+     "field": "audit"
+    },
+    {
+     "session": "2016秋",
+     "q": 11,
+     "role": "distractor",
+     "field": "audit"
+    },
+    {
+     "session": "2019春",
+     "q": 10,
+     "role": "distractor",
+     "field": "service"
+    },
+    {
+     "session": "2025秋",
+     "q": 10,
+     "role": "correct",
+     "field": "service"
+    }
+   ]
+  },
+  {
+   "term": "3C分析",
+   "field": "strategy",
+   "group": "分析",
+   "mean": "自社・顧客・競合の3つから事業環境を見る。",
+   "correct": 0,
+   "distractor": 2,
+   "unknown": 2,
+   "exams": [
+    {
+     "session": "2010春",
+     "q": 3,
+     "role": "unknown",
+     "field": "strategy"
+    },
+    {
+     "session": "2011特別",
+     "q": 1,
+     "role": "distractor",
+     "field": "strategy"
+    },
+    {
+     "session": "2012秋",
+     "q": 1,
+     "role": "unknown",
+     "field": "strategy"
+    },
+    {
+     "session": "2020後期",
+     "q": 2,
+     "role": "distractor",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "RFI",
+   "field": "strategy",
+   "group": "分析",
+   "mean": "調達の前に、供給者へ情報提供を求める文書。提案依頼のRFPより前の段階。",
+   "correct": 2,
+   "distractor": 2,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2011特別",
+     "q": 1,
+     "role": "correct",
+     "field": "strategy"
+    },
+    {
+     "session": "2016秋",
+     "q": 10,
+     "role": "distractor",
+     "field": "service"
+    },
+    {
+     "session": "2017秋",
+     "q": 9,
+     "role": "correct",
+     "field": "pm"
+    },
+    {
+     "session": "2022春",
+     "q": 10,
+     "role": "distractor",
+     "field": "service"
+    }
+   ]
+  },
+  {
+   "term": "RFP",
+   "field": "strategy",
+   "group": "分析",
+   "mean": "要件を示して提案を募る文書。",
+   "correct": 1,
+   "distractor": 3,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2011特別",
+     "q": 1,
+     "role": "distractor",
+     "field": "strategy"
+    },
+    {
+     "session": "2016秋",
+     "q": 9,
+     "role": "distractor",
+     "field": "pm"
+    },
+    {
+     "session": "2016秋",
+     "q": 10,
+     "role": "distractor",
+     "field": "service"
+    },
+    {
+     "session": "2018秋",
+     "q": 9,
+     "role": "correct",
+     "field": "pm"
+    }
+   ]
+  },
+  {
+   "term": "SSL",
+   "field": "security",
+   "group": "対策",
+   "mean": "TLSの前身。試験ではTLSと並べて「暗号化通信」の語として出る。",
+   "correct": 2,
+   "distractor": 1,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2010春",
+     "q": 9,
+     "role": "unknown",
+     "field": "security"
+    },
+    {
+     "session": "2012秋",
+     "q": 9,
+     "role": "distractor",
+     "field": "security"
+    },
+    {
+     "session": "2013秋",
+     "q": 8,
+     "role": "correct",
+     "field": "security"
+    },
+    {
+     "session": "2016秋",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "WBS",
+   "field": "pm",
+   "group": "計画",
+   "mean": "成果物と作業を階層に分解した図。スケジュールと担当の土台。",
+   "correct": 0,
+   "distractor": 4,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2015秋",
+     "q": 9,
+     "role": "distractor",
+     "field": "pm"
+    },
+    {
+     "session": "2017春",
+     "q": 9,
+     "role": "distractor",
+     "field": "pm"
+    },
+    {
+     "session": "2018秋",
+     "q": 9,
+     "role": "distractor",
+     "field": "pm"
+    },
+    {
+     "session": "2019秋",
+     "q": 9,
+     "role": "distractor",
+     "field": "pm"
+    }
+   ]
+  },
+  {
+   "term": "ゼロデイ",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "修正プログラムが公開される前の、まだ塞がれていない脆弱性を突く攻撃。",
+   "correct": 2,
+   "distractor": 2,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2013春",
+     "q": 9,
+     "role": "distractor",
+     "field": "security"
+    },
+    {
+     "session": "2015秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    },
+    {
+     "session": "2016春",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    },
+    {
+     "session": "2022春",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "プロトタイプ",
+   "field": "pm",
+   "group": "モデル",
+   "mean": "試しの版を早く作り、要件の誤解を潰してから本開発する。",
+   "correct": 3,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2011特別",
+     "q": 10,
+     "role": "correct",
+     "field": "pm"
+    },
+    {
+     "session": "2013春",
+     "q": 10,
+     "role": "correct",
+     "field": "pm"
+    },
+    {
+     "session": "2018秋",
+     "q": 9,
+     "role": "correct",
+     "field": "pm"
+    },
+    {
+     "session": "2021秋",
+     "q": 9,
+     "role": "distractor",
+     "field": "pm"
+    }
+   ]
+  },
+  {
+   "term": "改ざん",
+   "field": "security",
+   "group": "対策",
+   "mean": "データやソフトを不正に書き換えること。",
+   "correct": 2,
+   "distractor": 1,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2010春",
+     "q": 9,
+     "role": "unknown",
+     "field": "security"
+    },
+    {
+     "session": "2012春",
+     "q": 9,
+     "role": "distractor",
+     "field": "security"
+    },
+    {
+     "session": "2014春",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    },
+    {
+     "session": "2015春",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "盗聴",
+   "field": "security",
+   "group": "対策",
+   "mean": "通信や画面を第三者に見られること。暗号で防ぐ。",
+   "correct": 2,
+   "distractor": 1,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2010春",
+     "q": 9,
+     "role": "unknown",
+     "field": "security"
+    },
+    {
+     "session": "2012春",
+     "q": 9,
+     "role": "distractor",
+     "field": "security"
+    },
+    {
+     "session": "2014春",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    },
+    {
+     "session": "2017秋",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "CMDB",
+   "field": "service",
+   "group": "運用",
+   "mean": "構成要素とそれらの関係を記録したデータベース。影響範囲の判断に使う。",
+   "correct": 1,
+   "distractor": 1,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2016秋",
+     "q": 10,
+     "role": "distractor",
+     "field": "service"
+    },
+    {
+     "session": "2020後期",
+     "q": 10,
+     "role": "correct",
+     "field": "service"
+    },
+    {
+     "session": "2021春",
+     "q": 2,
+     "role": "unknown",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "DDoS攻撃",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "多数の端末から同時にDoSを仕掛ける攻撃。",
+   "correct": 0,
+   "distractor": 2,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2013春",
+     "q": 9,
+     "role": "distractor",
+     "field": "security"
+    },
+    {
+     "session": "2017春",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    },
+    {
+     "session": "2021春",
+     "q": 1,
+     "role": "unknown",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "DoS攻撃",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "大量の要求などでサービスを使えなくする攻撃。",
+   "correct": 0,
+   "distractor": 2,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2011特別",
+     "q": 9,
+     "role": "unknown",
+     "field": "security"
+    },
+    {
+     "session": "2015秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    },
+    {
+     "session": "2017秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "FW",
+   "field": "security",
+   "group": "防御",
+   "mean": "ファイアウォール。通過してよい通信だけを境界で許可する。",
+   "correct": 3,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2018秋",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    },
+    {
+     "session": "2019秋",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    },
+    {
+     "session": "2022秋",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "HTTPS",
+   "field": "security",
+   "group": "対策",
+   "mean": "HTTPをTLSで保護したWeb通信。",
+   "correct": 1,
+   "distractor": 2,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2012秋",
+     "q": 9,
+     "role": "distractor",
+     "field": "security"
+    },
+    {
+     "session": "2019秋",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    },
+    {
+     "session": "2025春",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "KPI",
+   "field": "strategy",
+   "group": "指標",
+   "mean": "目標の達成度を測る主要指標。",
+   "correct": 1,
+   "distractor": 2,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2016春",
+     "q": 2,
+     "role": "distractor",
+     "field": "strategy"
+    },
+    {
+     "session": "2019秋",
+     "q": 10,
+     "role": "correct",
+     "field": "service"
+    },
+    {
+     "session": "2022秋",
+     "q": 2,
+     "role": "distractor",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "LTV",
+   "field": "strategy",
+   "group": "指標",
+   "mean": "顧客生涯価値。一人の顧客が関係期間全体でもたらす利益。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 2,
+   "exams": [
+    {
+     "session": "2009春",
+     "q": 1,
+     "role": "unknown",
+     "field": "strategy"
+    },
+    {
+     "session": "2015春",
+     "q": 2,
+     "role": "unknown",
+     "field": "strategy"
+    },
+    {
+     "session": "2022秋",
+     "q": 2,
+     "role": "correct",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "SWOT",
+   "field": "strategy",
+   "group": "分析",
+   "mean": "強み・弱み・機会・脅威の4区分で内外の環境を整理する。",
+   "correct": 1,
+   "distractor": 1,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2010春",
+     "q": 3,
+     "role": "unknown",
+     "field": "strategy"
+    },
+    {
+     "session": "2013秋",
+     "q": 1,
+     "role": "correct",
+     "field": "strategy"
+    },
+    {
+     "session": "2020後期",
+     "q": 2,
+     "role": "distractor",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "WAF",
+   "field": "security",
+   "group": "防御",
+   "mean": "Web Application Firewall。SQLインジェクションなどWebアプリへの攻撃通信を遮断する。",
+   "correct": 2,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2016春",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    },
+    {
+     "session": "2022春",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    },
+    {
+     "session": "2023春",
+     "q": 1,
+     "role": "unknown",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "エスカレーション",
+   "field": "service",
+   "group": "運用",
+   "mean": "自分の権限や知識で解けない事案を、上位者や専門チームへ上げること。",
+   "correct": 2,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2021秋",
+     "q": 10,
+     "role": "distractor",
+     "field": "service"
+    },
+    {
+     "session": "2024春",
+     "q": 10,
+     "role": "correct",
+     "field": "service"
+    },
+    {
+     "session": "2025秋",
+     "q": 10,
+     "role": "correct",
+     "field": "service"
+    }
+   ]
+  },
+  {
+   "term": "デルファイ法",
+   "field": "pm",
+   "group": "計画",
+   "mean": "専門家が匿名で回答し、結果を見せて再度回答する見積り。他人の肩書きに引っ張られにくい。",
+   "correct": 2,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2014秋",
+     "q": 9,
+     "role": "correct",
+     "field": "pm"
+    },
+    {
+     "session": "2018春",
+     "q": 9,
+     "role": "correct",
+     "field": "pm"
+    },
+    {
+     "session": "2023春",
+     "q": 9,
+     "role": "distractor",
+     "field": "pm"
+    }
+   ]
+  },
+  {
+   "term": "トロイの木馬",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "役に立つソフトを装い、裏で不正な動作をするマルウェア。",
+   "correct": 0,
+   "distractor": 2,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2011特別",
+     "q": 9,
+     "role": "unknown",
+     "field": "security"
+    },
+    {
+     "session": "2013春",
+     "q": 9,
+     "role": "distractor",
+     "field": "security"
+    },
+    {
+     "session": "2018春",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "バリューチェーン",
+   "field": "strategy",
+   "group": "分析",
+   "mean": "購買から販売・サービスまでの活動を鎖に見立て、どこで価値とコストが生まれるかを見る。",
+   "correct": 1,
+   "distractor": 2,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2011特別",
+     "q": 1,
+     "role": "distractor",
+     "field": "strategy"
+    },
+    {
+     "session": "2012秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "strategy"
+    },
+    {
+     "session": "2020後期",
+     "q": 2,
+     "role": "correct",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "パスワードリスト攻撃",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "別のサイトから漏れたIDとパスワードの組を、そのまま別サービスで試す。",
+   "correct": 1,
+   "distractor": 1,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2015秋",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    },
+    {
+     "session": "2017秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    },
+    {
+     "session": "2021春",
+     "q": 1,
+     "role": "unknown",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "フィッシング",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "本物に似せた画面やメールでID・パスワードを奪う。",
+   "correct": 1,
+   "distractor": 1,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2010春",
+     "q": 9,
+     "role": "unknown",
+     "field": "security"
+    },
+    {
+     "session": "2015秋",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    },
+    {
+     "session": "2018春",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "ブルートフォース",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "パスワードを総当たりで試す攻撃。",
+   "correct": 2,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2017秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    },
+    {
+     "session": "2019春",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    },
+    {
+     "session": "2024秋",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "網羅性",
+   "field": "audit",
+   "group": "監査",
+   "mean": "対象の漏れがないこと。監査では、母集団の全件が標本抽出や照合の範囲に入っているかを見る。",
+   "correct": 3,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2014春",
+     "q": 9,
+     "role": "correct",
+     "field": "pm"
+    },
+    {
+     "session": "2016春",
+     "q": 11,
+     "role": "correct",
+     "field": "audit"
+    },
+    {
+     "session": "2016秋",
+     "q": 11,
+     "role": "correct",
+     "field": "audit"
+    }
+   ]
+  },
+  {
+   "term": "AES",
+   "field": "security",
+   "group": "対策",
+   "mean": "共通鍵暗号の代表的なアルゴリズム。",
+   "correct": 1,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2012秋",
+     "q": 9,
+     "role": "distractor",
+     "field": "security"
+    },
+    {
+     "session": "2017秋",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "BCP",
+   "field": "strategy",
+   "group": "分析",
+   "mean": "災害時にも重要業務を続け、復旧するための事業継続計画。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2016春",
+     "q": 2,
+     "role": "correct",
+     "field": "strategy"
+    },
+    {
+     "session": "2021春",
+     "q": 10,
+     "role": "unknown",
+     "field": "service"
+    }
+   ]
+  },
+  {
+   "term": "CAB",
+   "field": "service",
+   "group": "運用",
+   "mean": "変更諮問委員会。影響の大きい変更を承認する会議体。",
+   "correct": 1,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2011特別",
+     "q": 11,
+     "role": "correct",
+     "field": "service"
+    },
+    {
+     "session": "2016秋",
+     "q": 10,
+     "role": "distractor",
+     "field": "service"
+    }
+   ]
+  },
+  {
+   "term": "CASB",
+   "field": "security",
+   "group": "防御",
+   "mean": "クラウドサービスの利用を可視化し、危険な使い方を制御する。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2023春",
+     "q": 1,
+     "role": "unknown",
+     "field": "security"
+    },
+    {
+     "session": "2025秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "CI",
+   "field": "service",
+   "group": "運用",
+   "mean": "構成アイテム。CMDBで管理するサーバ、ソフト、文書などの単位。",
+   "correct": 0,
+   "distractor": 2,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2016秋",
+     "q": 10,
+     "role": "distractor",
+     "field": "service"
+    },
+    {
+     "session": "2017秋",
+     "q": 10,
+     "role": "distractor",
+     "field": "service"
+    }
+   ]
+  },
+  {
+   "term": "DMZ",
+   "field": "security",
+   "group": "防御",
+   "mean": "公開サーバを置く、社内ともインターネットとも隔てた緩衝地帯。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2009春",
+     "q": 9,
+     "role": "unknown",
+     "field": "security"
+    },
+    {
+     "session": "2017春",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "EDR",
+   "field": "security",
+   "group": "防御",
+   "mean": "端末の挙動を監視し、侵入後のマルウェア活動を検知・隔離する。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2022秋",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    },
+    {
+     "session": "2023春",
+     "q": 1,
+     "role": "unknown",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "OP25B",
+   "field": "security",
+   "group": "対策",
+   "mean": "外向きの25番ポートを塞ぎ、自社ネットからの迷惑メール送信を抑える。",
+   "correct": 0,
+   "distractor": 2,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2015春",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    },
+    {
+     "session": "2019秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "PKI",
+   "field": "security",
+   "group": "対策",
+   "mean": "公開鍵と証明書で、本人と鍵の対応を保証する基盤。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2010春",
+     "q": 9,
+     "role": "unknown",
+     "field": "security"
+    },
+    {
+     "session": "2016秋",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "PMO",
+   "field": "service",
+   "group": "運用",
+   "mean": "プロジェクトマネジメントを横断して支援・標準化する組織。サービス問の選択肢にも出る。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2011特別",
+     "q": 11,
+     "role": "correct",
+     "field": "service"
+    },
+    {
+     "session": "2021春",
+     "q": 10,
+     "role": "unknown",
+     "field": "service"
+    }
+   ]
+  },
+  {
+   "term": "PPM",
+   "field": "strategy",
+   "group": "分析",
+   "mean": "市場成長率と相対シェアで事業を花形・金のなる木・問題児・負け犬に分ける。",
+   "correct": 1,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2011特別",
+     "q": 1,
+     "role": "distractor",
+     "field": "strategy"
+    },
+    {
+     "session": "2012秋",
+     "q": 1,
+     "role": "correct",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "RADIUS",
+   "field": "security",
+   "group": "対策",
+   "mean": "ネットワーク接続時の認証・認可・記録を集中して行うプロトコル。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 2,
+   "exams": [
+    {
+     "session": "2010秋",
+     "q": 9,
+     "role": "unknown",
+     "field": "security"
+    },
+    {
+     "session": "2023春",
+     "q": 1,
+     "role": "unknown",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "RFC",
+   "field": "service",
+   "group": "運用",
+   "mean": "変更要求。変更の内容、理由、リスクを書いて審査に出す。",
+   "correct": 2,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2016秋",
+     "q": 10,
+     "role": "correct",
+     "field": "service"
+    },
+    {
+     "session": "2022春",
+     "q": 10,
+     "role": "correct",
+     "field": "service"
+    }
+   ]
+  },
+  {
+   "term": "SLA",
+   "field": "service",
+   "group": "運用",
+   "mean": "提供者と利用者の間で、サービス水準（稼働率、応答時間など）を合意した文書。",
+   "correct": 0,
+   "distractor": 2,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2011特別",
+     "q": 11,
+     "role": "distractor",
+     "field": "service"
+    },
+    {
+     "session": "2017秋",
+     "q": 10,
+     "role": "distractor",
+     "field": "service"
+    }
+   ]
+  },
+  {
+   "term": "SPOC",
+   "field": "service",
+   "group": "運用",
+   "mean": "問い合わせの単一窓口。利用者が連絡先を迷わない。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2021春",
+     "q": 10,
+     "role": "unknown",
+     "field": "service"
+    },
+    {
+     "session": "2025秋",
+     "q": 10,
+     "role": "correct",
+     "field": "service"
+    }
+   ]
+  },
+  {
+   "term": "SSH",
+   "field": "security",
+   "group": "対策",
+   "mean": "遠隔ログインやファイル転送を暗号化するプロトコル。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2010春",
+     "q": 9,
+     "role": "unknown",
+     "field": "security"
+    },
+    {
+     "session": "2025春",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "URLフィルタリング",
+   "field": "security",
+   "group": "対策",
+   "mean": "閲覧できるWebサイトを、区分や名簿で制限する。",
+   "correct": 1,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2017春",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    },
+    {
+     "session": "2018春",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "インクリメンタル",
+   "field": "pm",
+   "group": "モデル",
+   "mean": "機能を分割し、動く増分を順に積み上げる。",
+   "correct": 0,
+   "distractor": 2,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2021秋",
+     "q": 9,
+     "role": "distractor",
+     "field": "pm"
+    },
+    {
+     "session": "2025春",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "エスケープ",
+   "field": "security",
+   "group": "対策",
+   "mean": "特別な意味を持つ文字を、ただの文字として扱うよう変換する。",
+   "correct": 1,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2016春",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    },
+    {
+     "session": "2024秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "カニバリゼーション",
+   "field": "strategy",
+   "group": "競争",
+   "mean": "自社の新製品が、自社の既存製品の売上を奪うこと。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2015春",
+     "q": 2,
+     "role": "unknown",
+     "field": "strategy"
+    },
+    {
+     "session": "2021秋",
+     "q": 2,
+     "role": "distractor",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "クロスサイトスクリプティング",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "XSS。入力欄経由で他の利用者のブラウザにスクリプトを実行させる。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2009春",
+     "q": 9,
+     "role": "unknown",
+     "field": "security"
+    },
+    {
+     "session": "2013秋",
+     "q": 8,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "コアコンピタンス",
+   "field": "strategy",
+   "group": "分析",
+   "mean": "他社が簡単に真似できない、自社の中核となる能力。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2009春",
+     "q": 1,
+     "role": "unknown",
+     "field": "strategy"
+    },
+    {
+     "session": "2015春",
+     "q": 2,
+     "role": "correct",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "サービスカタログ",
+   "field": "service",
+   "group": "運用",
+   "mean": "提供中のサービスと、利用条件・窓口を利用者向けに一覧にしたもの。",
+   "correct": 0,
+   "distractor": 2,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2021秋",
+     "q": 10,
+     "role": "distractor",
+     "field": "service"
+    },
+    {
+     "session": "2023秋",
+     "q": 10,
+     "role": "distractor",
+     "field": "service"
+    }
+   ]
+  },
+  {
+   "term": "スパイラル",
+   "field": "pm",
+   "group": "モデル",
+   "mean": "計画、リスク分析、開発、評価を繰り返し、リスクを下げながら広げる。",
+   "correct": 0,
+   "distractor": 2,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2011特別",
+     "q": 10,
+     "role": "distractor",
+     "field": "pm"
+    },
+    {
+     "session": "2021秋",
+     "q": 9,
+     "role": "distractor",
+     "field": "pm"
+    }
+   ]
+  },
+  {
+   "term": "ゼロトラスト",
+   "field": "security",
+   "group": "防御",
+   "mean": "場所に関係なく、毎回認証し、必要最小限の権限だけを渡す考え方。境界の内側も信用しない。",
+   "correct": 1,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2024春",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    },
+    {
+     "session": "2025秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "ソーシャルエンジニアリング",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "人の心理や連絡手順につけ込み、情報や操作を引き出す。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 2,
+   "exams": [
+    {
+     "session": "2010春",
+     "q": 9,
+     "role": "unknown",
+     "field": "security"
+    },
+    {
+     "session": "2011特別",
+     "q": 9,
+     "role": "unknown",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "パレート図",
+   "field": "strategy",
+   "group": "指標",
+   "mean": "項目を大きい順に棒で並べ、累積比率の折れ線を重ねた図。重点を決める。",
+   "correct": 1,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2012秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "strategy"
+    },
+    {
+     "session": "2022秋",
+     "q": 9,
+     "role": "correct",
+     "field": "pm"
+    }
+   ]
+  },
+  {
+   "term": "ファイブフォース分析",
+   "field": "strategy",
+   "group": "分析",
+   "mean": "新規参入、売り手、買い手、代替品、業界内競合の5つの圧力で業界の収益性を見る。",
+   "correct": 1,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2011特別",
+     "q": 1,
+     "role": "correct",
+     "field": "strategy"
+    },
+    {
+     "session": "2020後期",
+     "q": 2,
+     "role": "distractor",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "ポートスキャン",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "開いているポートを調べ、攻撃口を探す偵察。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 2,
+   "exams": [
+    {
+     "session": "2009春",
+     "q": 9,
+     "role": "unknown",
+     "field": "security"
+    },
+    {
+     "session": "2011特別",
+     "q": 9,
+     "role": "unknown",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "リファクタリング",
+   "field": "pm",
+   "group": "モデル",
+   "mean": "外から見た動きは変えず、内部の構造だけを読みやすく安全に直す。",
+   "correct": 1,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2021秋",
+     "q": 9,
+     "role": "distractor",
+     "field": "pm"
+    },
+    {
+     "session": "2025秋",
+     "q": 9,
+     "role": "correct",
+     "field": "pm"
+    }
+   ]
+  },
+  {
+   "term": "リプレイ",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "正当な通信を記録し、あとから再送して認証をすり抜ける。",
+   "correct": 0,
+   "distractor": 2,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2024秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    },
+    {
+     "session": "2025春",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "中間者",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "通信経路に割り込み、内容を盗聴したり改ざんしたりする。",
+   "correct": 0,
+   "distractor": 2,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2024秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    },
+    {
+     "session": "2025春",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "優先度",
+   "field": "embedded",
+   "group": "設計",
+   "mean": "タスクやチケットを、どれから処理するかを決める順位。組込みでは割込みやタスクの実行順、サービスデスクでは問い合わせの対応順に使う。",
+   "correct": 2,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2017春",
+     "q": 7,
+     "role": "correct",
+     "field": "embedded"
+    },
+    {
+     "session": "2025秋",
+     "q": 10,
+     "role": "correct",
+     "field": "service"
+    }
+   ]
+  },
+  {
+   "term": "差別化",
+   "field": "strategy",
+   "group": "競争",
+   "mean": "価格以外の独自性で選ばれる戦略。ポーターの基本戦略の一つ。",
+   "correct": 1,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2013春",
+     "q": 1,
+     "role": "correct",
+     "field": "strategy"
+    },
+    {
+     "session": "2021春",
+     "q": 2,
+     "role": "distractor",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "機密性",
+   "field": "security",
+   "group": "対策",
+   "mean": "許可された人だけが情報にアクセスできること。",
+   "correct": 0,
+   "distractor": 2,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2016秋",
+     "q": 11,
+     "role": "distractor",
+     "field": "audit"
+    },
+    {
+     "session": "2019春",
+     "q": 10,
+     "role": "distractor",
+     "field": "service"
+    }
+   ]
+  },
+  {
+   "term": "監査手続",
+   "field": "audit",
+   "group": "監査",
+   "mean": "監査証拠を入手するための、質問・閲覧・観察・再実施などの具体的な手順。",
+   "correct": 0,
+   "distractor": 2,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2014秋",
+     "q": 11,
+     "role": "distractor",
+     "field": "audit"
+    },
+    {
+     "session": "2018春",
+     "q": 11,
+     "role": "distractor",
+     "field": "audit"
+    }
+   ]
+  },
+  {
+   "term": "監査調書",
+   "field": "audit",
+   "group": "監査",
+   "mean": "監査人が手続と結論の根拠を残す記録。",
+   "correct": 1,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2013春",
+     "q": 12,
+     "role": "correct",
+     "field": "service"
+    },
+    {
+     "session": "2018春",
+     "q": 11,
+     "role": "distractor",
+     "field": "audit"
+    }
+   ]
+  },
+  {
+   "term": "踏み台",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "侵入した別の機器や子会社を中継して、本当の標的を攻撃する。",
+   "correct": 2,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2012春",
+     "q": 9,
+     "role": "correct",
+     "field": "security"
+    },
+    {
+     "session": "2016春",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "CSIRT",
+   "field": "security",
+   "group": "対策",
+   "mean": "インシデントに対応する組織内の専門チーム。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2023春",
+     "q": 1,
+     "role": "unknown",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "DNSSEC",
+   "field": "security",
+   "group": "対策",
+   "mean": "DNS応答に署名を付け、改ざんやなりすましを検知する。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2010春",
+     "q": 9,
+     "role": "unknown",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "DNSキャッシュポイズニング",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "DNSのキャッシュに偽の対応を入れ、利用者を偽サイトへ誘導する。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2021春",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "EVM",
+   "field": "pm",
+   "group": "計画",
+   "mean": "計画価値、出来高、実コストから、進捗の遅れとコスト超過を数値で見る手法。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2021春",
+     "q": 9,
+     "role": "distractor",
+     "field": "pm"
+    }
+   ]
+  },
+  {
+   "term": "ISMS",
+   "field": "security",
+   "group": "対策",
+   "mean": "組織の情報セキュリティを、方針・リスク評価・運用のサイクルで管理する仕組み。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2021秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "KEDB",
+   "field": "service",
+   "group": "運用",
+   "mean": "既知エラーのデータベース。回避策が分かっている障害の記録。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2020後期",
+     "q": 10,
+     "role": "distractor",
+     "field": "service"
+    }
+   ]
+  },
+  {
+   "term": "MDM",
+   "field": "security",
+   "group": "防御",
+   "mean": "スマートフォンやPCの設定・消去を組織が遠隔で管理する仕組み。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2025秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "RASP",
+   "field": "security",
+   "group": "防御",
+   "mean": "アプリ自身が実行中の攻撃を検知して防ぐ技術。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2025秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "RSA",
+   "field": "security",
+   "group": "対策",
+   "mean": "公開鍵暗号の代表的なアルゴリズム。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2017秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "S/MIME",
+   "field": "security",
+   "group": "対策",
+   "mean": "メールを証明書で署名・暗号化する方式。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2012秋",
+     "q": 9,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "SBOM",
+   "field": "security",
+   "group": "防御",
+   "mean": "ソフトウェア部品表。利用中のライブラリの名前・版・供給元を一覧にし、脆弱性の影響範囲をすぐ判断する。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2025秋",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "SIEM",
+   "field": "security",
+   "group": "防御",
+   "mean": "ログを集めて相関分析し、攻撃の予兆やインシデントを見つける。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2022春",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "SLCP",
+   "field": "security",
+   "group": "防御",
+   "mean": "ソフトウェアライフサイクルプロセス。開発から廃棄までの工程の枠組み。セキュリティ文脈ではサプライチェーン管理の関連語として選択肢に出る。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2025秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "SPF",
+   "field": "security",
+   "group": "対策",
+   "mean": "送信元ドメインが、そのメールサーバからの送信を許可しているか検証する仕組み。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2018秋",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "TLS",
+   "field": "security",
+   "group": "対策",
+   "mean": "通信を暗号化し、相手を確認するプロトコル。HTTPSの土台。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2016春",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "need-to-know",
+   "field": "security",
+   "group": "防御",
+   "mean": "業務に必要な情報だけを見せる原則。過剰な権限を与えない。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2025秋",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "アローダイアグラム",
+   "field": "pm",
+   "group": "計画",
+   "mean": "作業を矢線で表し、前後関係と所要時間を示す図。クリティカルパスの算出に使う。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2021秋",
+     "q": 9,
+     "role": "distractor",
+     "field": "pm"
+    }
+   ]
+  },
+  {
+   "term": "アーンドバリュー",
+   "field": "pm",
+   "group": "計画",
+   "mean": "出来高。計画額、出来高、実コストを比べて進捗とコストを同時に見る。EVMの中核。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2021秋",
+     "q": 9,
+     "role": "distractor",
+     "field": "pm"
+    }
+   ]
+  },
+  {
+   "term": "インシデント",
+   "field": "service",
+   "group": "運用",
+   "mean": "サービスを予定どおり使えなくする、またはそのおそれがある事象。まず復旧を優先する。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2018秋",
+     "q": 10,
+     "role": "correct",
+     "field": "service"
+    }
+   ]
+  },
+  {
+   "term": "ウォーターフォール",
+   "field": "pm",
+   "group": "モデル",
+   "mean": "要件、設計、実装、テストを上流から下流へ一度ずつ進める。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2011特別",
+     "q": 10,
+     "role": "distractor",
+     "field": "pm"
+    }
+   ]
+  },
+  {
+   "term": "カミンスキーアタック",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "DNSキャッシュポイズニングを効率よく成功させる手法。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2013春",
+     "q": 9,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "キャパシティ",
+   "field": "service",
+   "group": "運用",
+   "mean": "需要に対して性能や容量が足りるかを計画・監視すること。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2025春",
+     "q": 9,
+     "role": "distractor",
+     "field": "pm"
+    }
+   ]
+  },
+  {
+   "term": "クラッシング",
+   "field": "pm",
+   "group": "計画",
+   "mean": "資源を追加して期間を縮める。コストは増えやすい。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2012秋",
+     "q": 10,
+     "role": "unknown",
+     "field": "pm"
+    }
+   ]
+  },
+  {
+   "term": "クリティカルパス",
+   "field": "pm",
+   "group": "計画",
+   "mean": "遅れがそのまま全体の遅れになる、余裕のない最長経路。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2019春",
+     "q": 9,
+     "role": "correct",
+     "field": "pm"
+    }
+   ]
+  },
+  {
+   "term": "コストプラスプライシング",
+   "field": "strategy",
+   "group": "価格",
+   "mean": "原価に利益を加算して価格を決める。マークアップと同系統。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2016秋",
+     "q": 2,
+     "role": "unknown",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "コストリーダーシップ戦略",
+   "field": "strategy",
+   "group": "競争",
+   "mean": "業界で最も低いコストを実現し、価格で優位に立つ戦略。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2023春",
+     "q": 2,
+     "role": "distractor",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "サニタイズ",
+   "field": "security",
+   "group": "対策",
+   "mean": "入力から危険な文字を除去・無害化する。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2024秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "サンクコスト",
+   "field": "strategy",
+   "group": "競争",
+   "mean": "すでに支出し、回収できない費用。これからの判断に含めてはいけない。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2009春",
+     "q": 1,
+     "role": "unknown",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "サンドボックス",
+   "field": "security",
+   "group": "防御",
+   "mean": "疑わしいプログラムを隔離した環境で動かし、本番に影響しないか観察する。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2025秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "シナジー",
+   "field": "strategy",
+   "group": "競争",
+   "mean": "複数の事業を組み合わせて、単独より大きな効果を出すこと。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2025春",
+     "q": 2,
+     "role": "correct",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "スキミングプライシング",
+   "field": "strategy",
+   "group": "価格",
+   "mean": "最初に高い価格を付け、イノベータ層から順に下げる。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2016秋",
+     "q": 2,
+     "role": "unknown",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "スプーフィング",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "送信元を詐称するなりすまし。IP、メール、DNSなどで使う。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2009春",
+     "q": 9,
+     "role": "unknown",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "ディジタルフォレンジックス",
+   "field": "security",
+   "group": "対策",
+   "mean": "侵入や不正の証拠を、改変せずに保全・分析する手続。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2020後期",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "ニッチマーケティング",
+   "field": "strategy",
+   "group": "競争",
+   "mean": "小さな特定市場に絞って資源を集中する。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2011秋",
+     "q": 1,
+     "role": "unknown",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "ハッシュ",
+   "field": "security",
+   "group": "対策",
+   "mean": "任意の長さのデータから固定長の指紋を作る一方向の変換。パスワード保存や改ざん検知に使う。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2015春",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "バッファオーバフロー",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "確保したメモリを超えて書き込み、不正なコードを実行させる攻撃。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2011特別",
+     "q": 9,
+     "role": "unknown",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "バランススコアカード",
+   "field": "strategy",
+   "group": "分析",
+   "mean": "財務・顧客・業務プロセス・学習と成長の4視点で戦略を指標に落とす。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2012秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "バーンダウンチャート",
+   "field": "pm",
+   "group": "計画",
+   "mean": "残作業が減っていく様子を時間軸で示す図。アジャイルの進捗確認に使う。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2021秋",
+     "q": 9,
+     "role": "correct",
+     "field": "pm"
+    }
+   ]
+  },
+  {
+   "term": "ファストトラッキング",
+   "field": "pm",
+   "group": "計画",
+   "mean": "本来は順番の作業を重ねて期間を縮める。手戻りリスクが増える。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2012秋",
+     "q": 10,
+     "role": "unknown",
+     "field": "pm"
+    }
+   ]
+  },
+  {
+   "term": "ブラックリスト",
+   "field": "security",
+   "group": "対策",
+   "mean": "危険な送信元や操作だけを拒否する方式。漏れが残りやすい。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2013春",
+     "q": 9,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "ブルーオーシャン",
+   "field": "strategy",
+   "group": "競争",
+   "mean": "競合のいない新しい市場を創る考え方。対義はレッドオーシャン。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2019秋",
+     "q": 2,
+     "role": "distractor",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "ペネトレーションプライシング",
+   "field": "strategy",
+   "group": "価格",
+   "mean": "最初から低い価格でシェアを素早く取る。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2016秋",
+     "q": 2,
+     "role": "unknown",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "ポジショニング",
+   "field": "strategy",
+   "group": "競争",
+   "mean": "顧客の頭の中で、競合と違う位置を占めること。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2016秋",
+     "q": 2,
+     "role": "unknown",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "マイルストーン",
+   "field": "pm",
+   "group": "計画",
+   "mean": "工程の区切りとなる、期間ゼロの重要な到達点。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2021秋",
+     "q": 9,
+     "role": "distractor",
+     "field": "pm"
+    }
+   ]
+  },
+  {
+   "term": "マークアッププライシング",
+   "field": "strategy",
+   "group": "価格",
+   "mean": "原価に一定の利幅を乗せて価格を決める。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2016秋",
+     "q": 2,
+     "role": "unknown",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "ランサムウェア",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "データを暗号化し、復元と引き換えに金を要求するマルウェア。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2018春",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "ワンタイムパスワード",
+   "field": "security",
+   "group": "対策",
+   "mean": "一度きり、または短時間だけ有効なパスワード。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2012秋",
+     "q": 9,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "人口統計的変数",
+   "field": "strategy",
+   "group": "指標",
+   "mean": "年齢、性別、所得など、人の属性で市場を分ける基準。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2009春",
+     "q": 1,
+     "role": "unknown",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "価格弾力性",
+   "field": "strategy",
+   "group": "競争",
+   "mean": "価格を変えたとき需要がどれだけ動くか。弾力性が高いと値上げで大きく減る。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2009春",
+     "q": 1,
+     "role": "unknown",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "単体テスト",
+   "field": "pm",
+   "group": "計画",
+   "mean": "モジュール単体が仕様どおりか確認するテスト。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2016春",
+     "q": 9,
+     "role": "correct",
+     "field": "pm"
+    }
+   ]
+  },
+  {
+   "term": "参入障壁",
+   "field": "strategy",
+   "group": "競争",
+   "mean": "新規参入を難しくする要因。規模、ブランド、規制、切替コストなど。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2009春",
+     "q": 1,
+     "role": "unknown",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "受入テスト",
+   "field": "pm",
+   "group": "計画",
+   "mean": "発注者や利用者が、業務で使えるかを確認する最終のテスト。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2024秋",
+     "q": 11,
+     "role": "correct",
+     "field": "audit"
+    }
+   ]
+  },
+  {
+   "term": "地理的変数",
+   "field": "strategy",
+   "group": "指標",
+   "mean": "地域や気候で市場を分ける基準。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2009春",
+     "q": 1,
+     "role": "unknown",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "境界防御",
+   "field": "security",
+   "group": "防御",
+   "mean": "社内を信頼できる領域、外側を信頼できない領域と分け、境界のFWで侵入を止める考え方。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2025秋",
+     "q": 1,
+     "role": "correct",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "多層防御",
+   "field": "security",
+   "group": "防御",
+   "mean": "FW、WAF、EDRなど複数の対策を重ね、1つが破られても被害を食い止める。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2025秋",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "心理的変数",
+   "field": "strategy",
+   "group": "指標",
+   "mean": "価値観やライフスタイルで市場を分ける基準。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2009春",
+     "q": 1,
+     "role": "unknown",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "標的型攻撃",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "特定の組織を狙い、メールなどで侵入して情報を盗む攻撃。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2013春",
+     "q": 9,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "水飲み場型攻撃",
+   "field": "security",
+   "group": "攻撃",
+   "mean": "標的がよく見るWebサイトを改ざんし、そこからマルウェアに感染させる。",
+   "correct": 0,
+   "distractor": 1,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2018春",
+     "q": 1,
+     "role": "distractor",
+     "field": "security"
+    }
+   ]
+  },
+  {
+   "term": "行動的変数",
+   "field": "strategy",
+   "group": "指標",
+   "mean": "購買行動や利用頻度など、行動で市場を分ける基準。",
+   "correct": 0,
+   "distractor": 0,
+   "unknown": 1,
+   "exams": [
+    {
+     "session": "2009春",
+     "q": 1,
+     "role": "unknown",
+     "field": "strategy"
+    }
+   ]
+  },
+  {
+   "term": "補完コントロール",
+   "field": "audit",
+   "group": "監査",
+   "mean": "本来の統制が使えないときの代替の管理策。",
+   "correct": 1,
+   "distractor": 0,
+   "unknown": 0,
+   "exams": [
+    {
+     "session": "2014秋",
+     "q": 11,
+     "role": "correct",
+     "field": "audit"
+    }
+   ]
+  }
+ ]
+}

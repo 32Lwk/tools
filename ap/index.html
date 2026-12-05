@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>応用情報 午後の知識用語 — tools.yutok.dev</title>
+  <script src="../theme-boot.js"></script>
+  <link rel="stylesheet" href="../theme.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a class="back" href="../">← tools</a>
+      <h1>応用情報 午後の知識用語</h1>
+      <p class="lead">2009年春〜2025年秋。セキュリティ、経営戦略、組込み、プロジェクト、サービス、監査で、用語を選ぶ問題と用語を書かせる問題だけを集計しています。問題文そのものは載せていません。</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="panel controls">
+      <label class="search">
+        <span class="sr">用語を検索</span>
+        <input id="q" type="search" placeholder="用語・意味・試験回" autocomplete="off">
+      </label>
+      <div id="fields" class="chips" role="tablist"></div>
+      <div class="meta">
+        <span id="count"></span>
+        <label class="sort">
+          並び
+          <select id="sort">
+            <option value="total">出題回数</option>
+            <option value="correct">正解回数</option>
+            <option value="name">名前</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section id="figures" class="figures" hidden></section>
+    <section id="list" class="list"></section>
+    <p id="empty" class="empty" hidden>該当する用語はありません。</p>
+
+    <p class="foot">
+      正解は解答そのもの、不正解は同じ解答群のひっかけ、不明は記号と結び付けられなかった語です。
+      2014年春より前は問番号が今と違うため、出題趣旨で同じ分野に揃えています。
+    </p>
+  </main>
+
+  <script src="../theme.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
