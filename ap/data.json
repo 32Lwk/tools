@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "range": "2009春〜2025秋",
  "note": "図は定番の型を公開資料で確認し、同じ配置で描き起こしたものです。過去問や教科書の図は複製していません。",
  "sources": [
   {
-   "title": "SWOT",
+   "title": "SWOT（Strengths / Weaknesses / Opportunities / Threats）",
    "url": "https://www.justsystems.com/jp/marketing-research/article/swot/"
   },
   {
-   "title": "3C・PEST・ファイブフォース",
+   "title": "3C（Customer / Company / Competitor）・PEST（Political / Economic / Social / Technological）・ファイブフォース",
    "url": "https://qiita.com/MetroOsamu/items/a69d66ac5b9ee68dd5c9"
   },
   {
@@ -24,7 +24,7 @@
    "url": "https://smart-stage.jp/blog/p202/"
   },
   {
-   "title": "CRMとSFA",
+   "title": "CRM（Customer Relationship Management）とSFA（Sales Force Automation）",
    "url": "https://www.issoh.co.jp/column/details/12808/"
   },
   {
@@ -32,11 +32,11 @@
    "url": "https://www.projectwizards.net/ja/project-management-glossary/fast-tracking"
   },
   {
-   "title": "ITIL",
+   "title": "ITIL（Information Technology Infrastructure Library）",
    "url": "https://ja.wikipedia.org/wiki/ITIL"
   },
   {
-   "title": "RTOとRPO",
+   "title": "RTO（Recovery Time Objective）とRPO（Recovery Point Objective）",
    "url": "https://ja.wikipedia.org/wiki/%E4%BA%8B%E6%A5%AD%E7%B6%99%E7%B6%9A%E8%A8%88%E7%94%BB"
   }
  ],
@@ -1394,7 +1394,7 @@
    ]
   },
   {
-   "term": "SLA",
+   "term": "SLA（Service Level Agreement）",
    "field": "service",
    "group": "運用",
    "mean": "提供者と利用者の間で、サービス水準（稼働率、応答時間など）を合意した文書。",
@@ -1610,7 +1610,7 @@
    ]
   },
   {
-   "term": "FW",
+   "term": "FW（Firewall）",
    "field": "security",
    "group": "防御",
    "mean": "ファイアウォール。通過してよい通信だけを境界で許可する。",
@@ -1916,7 +1916,7 @@
    ]
   },
   {
-   "term": "リアルタイムOS",
+   "term": "リアルタイムOS（Operating System）",
    "field": "embedded",
    "group": "設計",
    "mean": "処理を決められた時間内に終えることを優先するOS。優先度の高い割込みが来ると、実行中の低い処理を止めて切り替える。",
@@ -2012,7 +2012,7 @@
    ]
   },
   {
-   "term": "DMZ",
+   "term": "DMZ（Demilitarized Zone）",
    "field": "security",
    "group": "防御",
    "mean": "公開サーバを置く、社内ともインターネットとも隔てた緩衝地帯。",
@@ -2102,7 +2102,7 @@
    ]
   },
   {
-   "term": "KPI",
+   "term": "KPI（Key Performance Indicator）",
    "field": "strategy",
    "group": "指標",
    "mean": "目標の達成度を測る主要指標。",
@@ -3230,7 +3230,7 @@
    ]
   },
   {
-   "term": "RFP",
+   "term": "RFP（Request For Proposal）",
    "field": "strategy",
    "group": "分析",
    "mean": "要件を示して提案を募る文書。",
@@ -3296,7 +3296,7 @@
    ]
   },
   {
-   "term": "SQLインジェクション",
+   "term": "SQL（Structured Query Language）インジェクション",
    "field": "security",
    "group": "攻撃",
    "mean": "入力にSQLを混ぜ、データベースを不正に操作する攻撃。",
@@ -3494,7 +3494,7 @@
    ]
   },
   {
-   "term": "ERP",
+   "term": "ERP（Enterprise Resource Planning）",
    "field": "strategy",
    "group": "仕組み",
    "mean": "会計、販売、購買、在庫、生産を一つのデータでつなぐ基幹システム。顧客接点の記録はCRMの役割。",
@@ -3554,7 +3554,7 @@
    ]
   },
   {
-   "term": "HTTPS",
+   "term": "HTTPS（Hypertext Transfer Protocol Secure）",
    "field": "security",
    "group": "対策",
    "mean": "HTTPをTLSで保護したWeb通信。",
@@ -3614,7 +3614,7 @@
    ]
   },
   {
-   "term": "IoT",
+   "term": "IoT（Internet of Things）",
    "field": "strategy",
    "group": "仕組み",
    "mean": "センサや機器をネットにつなぎ、状態を取って制御や分析に使う。組込みの機器側と、経営側の新しいサービス両方に出る。",
@@ -3674,7 +3674,7 @@
    ]
   },
   {
-   "term": "SWOT",
+   "term": "SWOT（Strengths / Weaknesses / Opportunities / Threats）",
    "field": "strategy",
    "group": "分析",
    "mean": "強み・弱みは自社の内部、機会・脅威は市場の外部。プラスが強みと機会、マイナスが弱みと脅威。PESTは外部だけを政治・経済・社会・技術に分ける前段で、内部は見ない。",
@@ -3734,7 +3734,7 @@
    ]
   },
   {
-   "term": "SaaS",
+   "term": "SaaS（Software as a Service）",
    "field": "strategy",
    "group": "仕組み",
    "mean": "ソフトをインターネット経由で使う。サーバを自前で持たない。PaaSはアプリを載せる基盤、IaaSはマシンやネットワークの土台を借りる。",
@@ -4334,7 +4334,7 @@
    ]
   },
   {
-   "term": "SSL",
+   "term": "SSL（Secure Sockets Layer）",
    "field": "security",
    "group": "対策",
    "mean": "TLSの前身。試験ではTLSと並べて「暗号化通信」の語として出る。",
@@ -4874,7 +4874,7 @@
    ]
   },
   {
-   "term": "EVM",
+   "term": "EVM（Earned Value Management）",
    "field": "pm",
    "group": "計画",
    "mean": "計画価値PV、出来高EV、実コストACを比べる。SPIはEV÷PVで1未満なら遅れ、CPIはEV÷ACで1未満なら費用がかさんでいる。",
@@ -4922,7 +4922,7 @@
    ]
   },
   {
-   "term": "WAF",
+   "term": "WAF（Web Application Firewall）",
    "field": "security",
    "group": "防御",
    "mean": "Web Application Firewall。SQLインジェクションなどWebアプリへの攻撃通信を遮断する。",
@@ -4970,7 +4970,7 @@
    ]
   },
   {
-   "term": "WBS",
+   "term": "WBS（Work Breakdown Structure）",
    "field": "pm",
    "group": "計画",
    "mean": "成果物と作業を階層に分解した図。スケジュールと担当の土台。",
@@ -5354,7 +5354,7 @@
    ]
   },
   {
-   "term": "3C分析",
+   "term": "3C（Customer / Company / Competitor）分析",
    "field": "strategy",
    "group": "分析",
    "mean": "顧客、自社、競合の3つで事業を見る。顧客が何を求め、自社が何を出せ、競合とどこが違うか。SWOTが内外の棚卸しなのに対し、3Cは三者の関係を見る。",
@@ -5396,7 +5396,7 @@
    ]
   },
   {
-   "term": "BCP",
+   "term": "BCP（Business Continuity Plan）",
    "field": "strategy",
    "group": "分析",
    "mean": "災害でも重要業務を続け、戻すための計画。止まった影響を見るのがBIA、いつまでに戻すかがRTO、いつのデータまで戻すかがRPO。",
@@ -5438,7 +5438,7 @@
    ]
   },
   {
-   "term": "DoS攻撃",
+   "term": "DoS（Denial of Service）攻撃",
    "field": "security",
    "group": "攻撃",
    "mean": "大量の要求などでサービスを使えなくする攻撃。",
@@ -5480,7 +5480,7 @@
    ]
   },
   {
-   "term": "PMBOK",
+   "term": "PMBOK（Project Management Body of Knowledge）",
    "field": "pm",
    "group": "計画",
    "mean": "プロジェクトマネジメントの知識の体系。立上げから終結までのプロセスと、スコープ、スケジュール、コストなどの領域で整理する。",
@@ -5522,7 +5522,7 @@
    ]
   },
   {
-   "term": "RFI",
+   "term": "RFI（Request For Information）",
    "field": "strategy",
    "group": "分析",
    "mean": "調達の前に、供給者へ情報提供を求める文書。提案依頼のRFPより前の段階。",
@@ -5564,7 +5564,7 @@
    ]
   },
   {
-   "term": "URLフィルタリング",
+   "term": "URL（Uniform Resource Locator）フィルタリング",
    "field": "security",
    "group": "対策",
    "mean": "閲覧できるWebサイトを、区分や名簿で制限する。",
@@ -5606,7 +5606,7 @@
    ]
   },
   {
-   "term": "VPN",
+   "term": "VPN（Virtual Private Network）",
    "field": "security",
    "group": "対策",
    "mean": "公衆のネットワークの上に、暗号化された専用の通り道を作る。遠隔地から社内へ入る経路に出る。",
@@ -5900,7 +5900,7 @@
    ]
   },
   {
-   "term": "CPI",
+   "term": "CPI（Cost Performance Index）",
    "field": "pm",
    "group": "進捗",
    "mean": "EV÷AC。1より小さいと、出来高の割に金を使いすぎている。遅れはSPI（EV÷PV）で見る。",
@@ -5936,7 +5936,7 @@
    ]
   },
   {
-   "term": "DDoS攻撃",
+   "term": "DDoS（Distributed Denial of Service）攻撃",
    "field": "security",
    "group": "攻撃",
    "mean": "多数の端末から同時にDoSを仕掛ける攻撃。",
@@ -5972,7 +5972,7 @@
    ]
   },
   {
-   "term": "LTV",
+   "term": "LTV（Customer Lifetime Value）",
    "field": "strategy",
    "group": "指標",
    "mean": "顧客生涯価値。一人の顧客が関係期間全体でもたらす利益。",
@@ -6008,7 +6008,7 @@
    ]
   },
   {
-   "term": "M&A",
+   "term": "M&A（Mergers and Acquisitions）",
    "field": "strategy",
    "group": "競争",
    "mean": "合併や買収で、時間を買って事業や顧客を得る。資本を必ずしも動かさない提携はアライアンス。",
@@ -6044,7 +6044,7 @@
    ]
   },
   {
-   "term": "PoC",
+   "term": "PoC（Proof of Concept）",
    "field": "strategy",
    "group": "仕組み",
    "mean": "本番の前に、実現できるかを小さく試す概念実証。プロトタイプは試作品そのもの、PoCはできるかどうかの確認。",
@@ -6080,7 +6080,7 @@
    ]
   },
   {
-   "term": "RFC",
+   "term": "RFC（Request For Change）",
    "field": "service",
    "group": "運用",
    "mean": "変更要求。変更の内容、理由、リスクを書いて審査に出す。",
@@ -6872,7 +6872,7 @@
    ]
   },
   {
-   "term": "CAB",
+   "term": "CAB（Change Advisory Board）",
    "field": "service",
    "group": "運用",
    "mean": "変更諮問委員会。影響の大きい変更を承認する会議体。",
@@ -6902,7 +6902,7 @@
    ]
   },
   {
-   "term": "CI",
+   "term": "CI（Configuration Item）",
    "field": "service",
    "group": "運用",
    "mean": "構成アイテム。CMDBで管理するサーバ、ソフト、文書などの単位。",
@@ -6932,7 +6932,7 @@
    ]
   },
   {
-   "term": "CMDB",
+   "term": "CMDB（Configuration Management Database）",
    "field": "service",
    "group": "運用",
    "mean": "構成要素とそれらの関係を記録したデータベース。影響範囲の判断に使う。",
@@ -6962,7 +6962,7 @@
    ]
   },
   {
-   "term": "CRM",
+   "term": "CRM（Customer Relationship Management）",
    "field": "strategy",
    "group": "仕組み",
    "mean": "顧客の購入や問い合わせなど接点を残し、関係を続ける仕組み。SFAは営業の案件管理、ERPは会計や在庫などの基幹業務。",
@@ -6992,7 +6992,7 @@
    ]
   },
   {
-   "term": "EDR",
+   "term": "EDR（Endpoint Detection and Response）",
    "field": "security",
    "group": "防御",
    "mean": "端末の挙動を監視し、侵入後のマルウェア活動を検知・隔離する。",
@@ -7022,7 +7022,7 @@
    ]
   },
   {
-   "term": "IDS",
+   "term": "IDS（Intrusion Detection System）",
    "field": "security",
    "group": "対策",
    "mean": "不正な通信や侵入の兆候を検知して知らせる。止めるところまではIPS。通してよい通信を決めるのはFW。",
@@ -7052,7 +7052,7 @@
    ]
   },
   {
-   "term": "PaaS",
+   "term": "PaaS（Platform as a Service）",
    "field": "strategy",
    "group": "仕組み",
    "mean": "アプリケーションを載せる実行環境を借りる。OSより上を自分で組むIaaSと、完成したソフトを使うSaaSの間。",
@@ -7082,7 +7082,7 @@
    ]
   },
   {
-   "term": "RADIUS",
+   "term": "RADIUS（Remote Authentication Dial-In User Service）",
    "field": "security",
    "group": "対策",
    "mean": "ネットワーク接続時の認証・認可・記録を集中して行うプロトコル。",
@@ -7112,7 +7112,7 @@
    ]
   },
   {
-   "term": "ROE",
+   "term": "ROE（Return On Equity）",
    "field": "strategy",
    "group": "指標",
    "mean": "自己資本に対する利益。株主から見た収益性。総資産に対する利益はROAで、分母が違う。",
@@ -7142,7 +7142,7 @@
    ]
   },
   {
-   "term": "RTO",
+   "term": "RTO（Recovery Time Objective）",
    "field": "service",
    "group": "継続",
    "mean": "障害のあと、いつまでにサービスを戻すかの目標時間。目標復旧時間。失ってよいデータの古さはRPO。",
@@ -7172,7 +7172,7 @@
    ]
   },
   {
-   "term": "S/MIME",
+   "term": "S/MIME（Secure / Multipurpose Internet Mail Extensions）",
    "field": "security",
    "group": "対策",
    "mean": "メールを証明書で署名・暗号化する方式。",
@@ -7202,7 +7202,7 @@
    ]
   },
   {
-   "term": "SFA",
+   "term": "SFA（Sales Force Automation）",
    "field": "strategy",
    "group": "仕組み",
    "mean": "引き合いから受注までの営業活動と案件を見える化する。CRMのうち営業の部分、と対比される。",
@@ -7232,7 +7232,7 @@
    ]
   },
   {
-   "term": "SPF",
+   "term": "SPF（Sender Policy Framework）",
    "field": "security",
    "group": "対策",
    "mean": "送信元ドメインが、そのメールサーバからの送信を許可しているか検証する仕組み。",
@@ -7262,7 +7262,7 @@
    ]
   },
   {
-   "term": "SPI",
+   "term": "SPI（Schedule Performance Index）",
    "field": "pm",
    "group": "進捗",
    "mean": "EV÷PV。1より小さいと、計画より作業が遅れている。費用の効率はCPIで、混ぜない。",
@@ -7292,7 +7292,7 @@
    ]
   },
   {
-   "term": "SPOC",
+   "term": "SPOC（Single Point Of Contact）",
    "field": "service",
    "group": "運用",
    "mean": "問い合わせの単一窓口。利用者が連絡先を迷わない。",
@@ -7322,7 +7322,7 @@
    ]
   },
   {
-   "term": "SSH",
+   "term": "SSH（Secure Shell）",
    "field": "security",
    "group": "対策",
    "mean": "遠隔ログインやファイル転送を暗号化するプロトコル。",
@@ -8012,7 +8012,7 @@
    ]
   },
   {
-   "term": "AES",
+   "term": "AES（Advanced Encryption Standard）",
    "field": "security",
    "group": "対策",
    "mean": "共通鍵暗号の代表的なアルゴリズム。",
@@ -8036,7 +8036,7 @@
    ]
   },
   {
-   "term": "BAC",
+   "term": "BAC（Budget At Completion）",
    "field": "pm",
    "group": "進捗",
    "mean": "プロジェクト完成までの承認済み総予算。EACは実績を踏まえた完成時の予測で、BACを超えると超過。",
@@ -8060,7 +8060,7 @@
    ]
   },
   {
-   "term": "BIA",
+   "term": "BIA（Business Impact Analysis）",
    "field": "service",
    "group": "継続",
    "mean": "業務が止まったときの影響を分析し、どれから戻すか、RTOとRPOをいくらにするかを決める。BCPの材料。",
@@ -8084,7 +8084,7 @@
    ]
   },
   {
-   "term": "CASB",
+   "term": "CASB（Cloud Access Security Broker）",
    "field": "security",
    "group": "防御",
    "mean": "社員が使うクラウドを可視化し、危険な使い方やシャドーITを制御する。端末を管理するMDMとは見る場所が違う。",
@@ -8108,7 +8108,7 @@
    ]
   },
   {
-   "term": "DNSキャッシュポイズニング",
+   "term": "DNS（Domain Name System）キャッシュポイズニング",
    "field": "security",
    "group": "攻撃",
    "mean": "DNSのキャッシュに偽の対応を入れ、利用者を偽サイトへ誘導する。",
@@ -8132,7 +8132,7 @@
    ]
   },
   {
-   "term": "DX",
+   "term": "DX（Digital Transformation）",
    "field": "strategy",
    "group": "仕組み",
    "mean": "デジタル技術で業務の効率化にとどめず、製品やビジネスの仕組み自体を変えること。",
@@ -8156,7 +8156,7 @@
    ]
   },
   {
-   "term": "EAC",
+   "term": "EAC（Estimate At Completion）",
    "field": "pm",
    "group": "進捗",
    "mean": "この調子だと完成時にいくらかかるかの予測。BACは、完成までの承認済み総予算で、予測ではない。",
@@ -8180,7 +8180,7 @@
    ]
   },
   {
-   "term": "IPS",
+   "term": "IPS（Intrusion Prevention System）",
    "field": "security",
    "group": "対策",
    "mean": "不正な通信を検知し、遮断までする。IDSは知らせるまで。",
@@ -8204,7 +8204,7 @@
    ]
   },
   {
-   "term": "ITIL",
+   "term": "ITIL（Information Technology Infrastructure Library）",
    "field": "service",
    "group": "運用",
    "mean": "ITサービスマネジメントの慣行集。インシデント、問題、変更、構成、サービスデスクの語はこの体系から来ている。",
@@ -8228,7 +8228,7 @@
    ]
   },
   {
-   "term": "IaaS",
+   "term": "IaaS（Infrastructure as a Service）",
    "field": "strategy",
    "group": "仕組み",
    "mean": "サーバ、ストレージ、ネットワークなどの土台を借りる。OSやアプリは利用者側が載せる。",
@@ -8252,7 +8252,7 @@
    ]
   },
   {
-   "term": "MTBF",
+   "term": "MTBF（Mean Time Between Failures）",
    "field": "service",
    "group": "継続",
    "mean": "故障してから次に故障するまでの平均時間。長いほど故障しにくい。修理の短さはMTTR。",
@@ -8276,7 +8276,7 @@
    ]
   },
   {
-   "term": "OEM",
+   "term": "OEM（Original Equipment Manufacturer）",
    "field": "strategy",
    "group": "競争",
    "mean": "相手のブランドで売る製品を供給する。自社名で売るのではない。",
@@ -8300,7 +8300,7 @@
    ]
   },
   {
-   "term": "OP25B",
+   "term": "OP25B（Outbound Port 25 Blocking）",
    "field": "security",
    "group": "対策",
    "mean": "外向きの25番ポートを塞ぎ、自社ネットからの迷惑メール送信を抑える。",
@@ -8324,7 +8324,7 @@
    ]
   },
   {
-   "term": "PEST",
+   "term": "PEST（Political / Economic / Social / Technological）",
    "field": "strategy",
    "group": "分析",
    "mean": "外部環境を政治、経済、社会、技術の4つで見る。SWOTの機会と脅威を出す前に使う。自社の強み弱みは入らない。",
@@ -8348,7 +8348,7 @@
    ]
   },
   {
-   "term": "PKI",
+   "term": "PKI（Public Key Infrastructure）",
    "field": "security",
    "group": "対策",
    "mean": "公開鍵と証明書で、本人と鍵の対応を保証する基盤。",
@@ -8372,7 +8372,7 @@
    ]
   },
   {
-   "term": "PMO",
+   "term": "PMO（Project Management Office）",
    "field": "service",
    "group": "運用",
    "mean": "プロジェクトマネジメントを横断して支援・標準化する組織。サービス問の選択肢にも出る。",
@@ -8396,7 +8396,7 @@
    ]
   },
   {
-   "term": "PPM",
+   "term": "PPM（Product Portfolio Management）",
    "field": "strategy",
    "group": "分析",
    "mean": "市場成長率と相対市場シェアの4マス。シェアが高い側を左に置くと、左上が花形、右上が問題児、左下が金のなる木、右下が負け犬。花形は両方高く、負け犬は両方低い。",
@@ -8420,7 +8420,7 @@
    ]
   },
   {
-   "term": "RFM",
+   "term": "RFM（Recency / Frequency / Monetary）",
    "field": "strategy",
    "group": "分析",
    "mean": "最終購入日、購入頻度、購入金額で顧客を分ける。地理や心理ではなく、購買の実績で分ける。",
@@ -8444,7 +8444,7 @@
    ]
   },
   {
-   "term": "RPO",
+   "term": "RPO（Recovery Point Objective）",
    "field": "service",
    "group": "継続",
    "mean": "いつの時点のデータまで戻せればよいか。バックアップの頻度の目安。戻すまでの時間はRTO。",
@@ -8468,7 +8468,7 @@
    ]
   },
   {
-   "term": "SIEM",
+   "term": "SIEM（Security Information and Event Management）",
    "field": "security",
    "group": "防御",
    "mean": "ログを集めて相関分析し、攻撃の予兆やインシデントを見つける。",
@@ -9284,7 +9284,7 @@
    ]
   },
   {
-   "term": "CSIRT",
+   "term": "CSIRT（Computer Security Incident Response Team）",
    "field": "security",
    "group": "対策",
    "mean": "インシデントに対応する組織内の専門チーム。",
@@ -9302,7 +9302,7 @@
    ]
   },
   {
-   "term": "DKIM",
+   "term": "DKIM（DomainKeys Identified Mail）",
    "field": "security",
    "group": "対策",
    "mean": "送信ドメインがメールに電子署名し、届くまでの改ざんを検知する。送ってよいサーバかを見るSPFとは見るものが違う。",
@@ -9320,7 +9320,7 @@
    ]
   },
   {
-   "term": "DNSSEC",
+   "term": "DNSSEC（Domain Name System Security Extensions）",
    "field": "security",
    "group": "対策",
    "mean": "DNS応答に署名を付け、改ざんやなりすましを検知する。",
@@ -9338,7 +9338,7 @@
    ]
   },
   {
-   "term": "IRR",
+   "term": "IRR（Internal Rate of Return）",
    "field": "strategy",
    "group": "指標",
    "mean": "NPVがゼロになる割引率。調達コストより高ければ採用を検討する。NPVが額なのに対し、IRRは率。",
@@ -9356,7 +9356,7 @@
    ]
   },
   {
-   "term": "ISMS",
+   "term": "ISMS（Information Security Management System）",
    "field": "security",
    "group": "対策",
    "mean": "組織の情報セキュリティを、方針・リスク評価・運用のサイクルで管理する仕組み。",
@@ -9374,7 +9374,7 @@
    ]
   },
   {
-   "term": "KEDB",
+   "term": "KEDB（Known Error Database）",
    "field": "service",
    "group": "運用",
    "mean": "既知エラーのデータベース。回避策が分かっている障害の記録。",
@@ -9392,7 +9392,7 @@
    ]
   },
   {
-   "term": "KGI",
+   "term": "KGI（Key Goal Indicator）",
    "field": "strategy",
    "group": "指標",
    "mean": "最終的な成果目標。売上や利益そのもの。KPIはそこへ至る途中の指標で、重要成功要因を測ることが多い。",
@@ -9410,7 +9410,7 @@
    ]
   },
   {
-   "term": "MDM",
+   "term": "MDM（Mobile Device Management）",
    "field": "security",
    "group": "防御",
    "mean": "スマートフォンやPCの設定、消去、アプリを組織が遠隔で管理する。クラウド利用の制御はCASB。",
@@ -9428,7 +9428,7 @@
    ]
   },
   {
-   "term": "MTTR",
+   "term": "MTTR（Mean Time To Repair）",
    "field": "service",
    "group": "継続",
    "mean": "故障を直すのにかかる平均時間。短いほど保守しやすい。稼働率はMTBF÷（MTBF+MTTR）で表すことが多い。",
@@ -9446,7 +9446,7 @@
    ]
   },
   {
-   "term": "NPV",
+   "term": "NPV（Net Present Value）",
    "field": "strategy",
    "group": "指標",
    "mean": "将来のキャッシュフローを現在の価値に割り引き、投資額と比べた正味。プラスなら、その割引率では投資する価値がある。",
@@ -9464,7 +9464,7 @@
    ]
   },
   {
-   "term": "OLA",
+   "term": "OLA（Operational Level Agreement）",
    "field": "service",
    "group": "運用",
    "mean": "サービスを支える内部のチーム同士の合意。利用者との合意であるSLAの、内側版。",
@@ -9482,7 +9482,7 @@
    ]
   },
   {
-   "term": "RASP",
+   "term": "RASP（Runtime Application Self-Protection）",
    "field": "security",
    "group": "防御",
    "mean": "動いているアプリ自身が、実行中の攻撃を検知して止める。入口で止めるWAFより、アプリの内側に近い。",
@@ -9500,7 +9500,7 @@
    ]
   },
   {
-   "term": "ROI",
+   "term": "ROI（Return On Investment）",
    "field": "strategy",
    "group": "指標",
    "mean": "投資額に対してどれだけ利益が戻ったか。利益÷投資額。お金の時間的価値まで見るならNPVやIRR。",
@@ -9518,7 +9518,7 @@
    ]
   },
   {
-   "term": "RSA",
+   "term": "RSA（Rivest–Shamir–Adleman）",
    "field": "security",
    "group": "対策",
    "mean": "公開鍵暗号の代表的なアルゴリズム。",
@@ -9536,7 +9536,7 @@
    ]
   },
   {
-   "term": "SBOM",
+   "term": "SBOM（Software Bill of Materials）",
    "field": "security",
    "group": "防御",
    "mean": "使っているライブラリの名前、版、供給元の一覧。脆弱性が出たとき、どこに影響するかをすぐ判断する。",
@@ -9554,7 +9554,7 @@
    ]
   },
   {
-   "term": "SLCP",
+   "term": "SLCP（Software Life Cycle Process）",
    "field": "security",
    "group": "防御",
    "mean": "企画から廃棄までのソフトウェアの工程の枠組み。2025秋のセキュリティでは、部品や供給の管理の選択肢として並んだ。",
@@ -9572,7 +9572,7 @@
    ]
   },
   {
-   "term": "TCO",
+   "term": "TCO（Total Cost of Ownership）",
    "field": "strategy",
    "group": "指標",
    "mean": "購入費だけでなく、運用、保守、教育、廃棄まで含めた総額。初期価格の安さだけでは比べない。",
@@ -9590,7 +9590,7 @@
    ]
   },
   {
-   "term": "TLS",
+   "term": "TLS（Transport Layer Security）",
    "field": "security",
    "group": "対策",
    "mean": "通信を暗号化し、相手を確認するプロトコル。HTTPSの土台。",
@@ -9608,7 +9608,7 @@
    ]
   },
   {
-   "term": "VRIO",
+   "term": "VRIO（Value / Rarity / Imitability / Organization）",
    "field": "strategy",
    "group": "競争",
    "mean": "経営資源に価値、希少性、模倣の難しさがあり、組織が使いこなせるかを見る。コアコンピタンスの判定に使う。",
