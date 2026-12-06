@@ -70,10 +70,14 @@
     });
   }
 
+  function termWithoutExpansion(term) {
+    return String(term || "").replace(/（[^）]*）|\([^)]*\)/g, "");
+  }
+
   function matches(t, needle) {
     if (field !== "all" && t.field !== field) return false;
     if (!needle) return true;
-    var blob = [t.term, t.mean, t.group]
+    var blob = [t.term, termWithoutExpansion(t.term), t.mean, t.group]
       .concat(t.exams.map(function (e) { return e.session + "問" + e.q; }))
       .join(" ")
       .toLowerCase();
